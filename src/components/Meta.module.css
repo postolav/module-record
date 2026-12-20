@@ -1,0 +1,10 @@
+.title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.title b { font-weight: 600; }
+.pill {
+  font: 500 13px/1.4 ui-monospace, 'SFMono-Regular', Consolas, monospace; letter-spacing: 0.02em;
+  padding: 1px 10px; border-radius: 999px; color: var(--teal);
+  background: color-mix(in srgb, var(--teal) 14%, var(--bg)); border: 1px solid color-mix(in srgb, var(--teal) 30%, transparent);
+}
+.row { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-size: 14px; color: color-mix(in srgb, var(--ink) 80%, var(--bg)); }
+.item { display: inline-flex; align-items: center; gap: 6px; }
+.icon { display: inline-flex; flex: none; color: var(--mute); }

@@ -1,0 +1,88 @@
+'use client';
+
+import Link from 'next/link';
+import { ChevronDown, TriangleAlert } from 'lucide-react';
+import { earliestDate, hostCourses, hostCapturedAt, latestDate, layers, tcdModules } from '../data';
+import { formatDate } from '../lib/dates';
+import { START_NOTE } from '../lib/copy';
+import { usePlan } from '../state/PlanProvider';
+import s from './start.module.css';
+
+const STATUS = {
+  public: 'public',
+  publicDated: 'public, dated',
+  missing: 'missing',
+  atTcd: 'at TCD',
+} as const;
+
+function datasetDates(d: 'host' | 'tcd' | 'both' | null): string[] {
+  const tcdDates = tcdModules.map((m) => m.capturedAt);
+  const tcd = earliestDate(tcdDates) === latestDate(tcdDates)
+    ? `Trinity module outlines captured ${formatDate(latestDate(tcdDates))}`
+    : `Trinity module outlines captured ${formatDate(earliestDate(tcdDates))} to ${formatDate(latestDate(tcdDates))}`;
+  const host = `SBE Exchange Bachelor Courses list captured ${formatDate(hostCapturedAt)}`;
+  return d === 'host' ? [host] : d === 'tcd' ? [tcd] : d === 'both' ? [host, tcd] : [];
+}
+
+export default function StartPage() {
+  const { plan, dispatch } = usePlan();
+  return (
+    <div className={s.page}>
+      <p className="mute small">Trinity Business → Maastricht University SBE · outgoing exchange</p>
+      <h1>Plan your Learning Agreement</h1>
+      <p>
+       Pick your exchange semester, shortlist modules, check the list against  published limits & deadlines, then take a draft to your coordinator. Every fact shows where it came from and when it was captured.
+      </p>
+      <div className={s.figs}>
+        <div className={s.stat}>
+          <b className={s.num}>{hostCourses.length}</b>
+          <span className={s.cap}><strong>Maastricht modules</strong> for exchange students</span>
+        </div>
+        <div className={s.stat}>
+          <b className={s.num}>{tcdModules.length}</b>
+          <span className={s.cap}><strong>Trinity modules</strong> in the dataset</span>
+        </div>
+        <div className={s.stat}>
+          <b className={`${s.num} ${s.zero}`}>{layers.decisionsRecorded}</b>
+          <span className={s.cap}><strong>past TCD decisions</strong> on record</span>
+        </div>
+      </div>
+      <div className={s.note} role="note">
+        <TriangleAlert className={s.noteIcon} size={22} aria-hidden="true" />
+        <p>{START_NOTE}</p>
+      </div>
+
+      <details className={s.accordion}>
+        <summary className={s.summary}>
+          <span>What would make a plan trustworthy?</span>
+          <ChevronDown className={s.chevron} size={22} aria-hidden="true" />
+        </summary>
+      <ol className={s.layers}>
+        {layers.layers.map((l) => (
+          <li key={l.n} className={`${s.layer} ${l.status === 'missing' ? s.gap : ''}`}>
+            <span className={s.k} aria-hidden="true">{l.n}</span>
+            <div>
+              <h3>
+                {l.title} <span className={s.status}>{STATUS[l.status]}</span>
+              </h3>
+              <p>{l.body}</p>
+              {datasetDates(l.dataset).map((t) => (
+                <p key={t} className="small mute">{t}</p>
+              ))}
+              {l.status === 'missing' && (
+                <p className="small mute">{layers.decisionsRecorded} decisions recorded so far.</p>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+      </details>
+
+      <div className={s.cta}>
+      <Link href="/setup/" className="btn primary" onClick={() => dispatch({ type: 'start' })}>
+        {plan.started ? 'Continue my plan' : 'Start my plan'}
+      </Link>
+      </div>
+    </div>
+  );
+}

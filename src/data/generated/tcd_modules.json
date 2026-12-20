@@ -1,0 +1,1492 @@
+[
+ {
+  "code": "BUU22580",
+  "name": "Business Ethics",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Become familiar with the essential theoretical approaches to business ethics and the role of the corporation in society.",
+   "Develop an understanding of the views concerning the extent of corporate obligations and the ethics related to other business practices such as paying, selling, buying and investing.",
+   "Develop critical thinking, reading, and writing skills on contemporary issues in business ethics.",
+   "Develop an ability to discuss challenging social and political issues productively with peers."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "In-class midterm test",
+    "weight": 20
+   },
+   {
+    "label": "Final exam",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 55,
+    "category": "Self-study"
+   },
+   {
+    "hours": 20,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 20,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22580_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22570",
+  "name": "Creative Thinking, Innovation and Entrepreneurial Action",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Demonstrate an understanding of the key concepts, dynamics, and vocabulary that shape the formation, growth, and sustainability of entrepreneurial ventures.",
+   "Explain and apply core frameworks and tools of entrepreneurship, innovation, and the lean startup approach (such as business models and opportunity evaluation).",
+   "Analyze the strategic, marketing, and financial decisions involved in building and growing entrepreneurial firms.",
+   "Apply course concepts to assess real-world entrepreneurial situations, opportunities, or ventures.",
+   "Develop and communicate creative, well-reasoned responses to entrepreneurial problems through collaborative work."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group assignments",
+    "weight": 20
+   },
+   {
+    "label": "Final exam",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 38,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 20,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 40,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22570_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22594",
+  "name": "Organisation Change for Sustainable Futures",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Recognize and explain the importance of the natural environment to management and organisational thought.",
+   "Communicate with environmental literacy – to speak in sophisticated scientific, economic and social ways about the environmental crises.",
+   "Develop the conceptual and methodological tools needed to analyse the interacting systems of nature, organisation, economy, public policy, and technology.",
+   "Understand the business-nature policy landscape and apply best practice tools to develop a corporate biodiversity strategy.",
+   "Develop self-awareness and resilience in dealing with the emotional burden of environmental change.",
+   "Develop transdisciplinary awareness and understanding of how personal spheres and approaches beyond academic and scientific knowledge (e.g. cultural and traditional) contribute to sustainability.",
+   "Creatively imagine and articulate visions of alternative futures."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Weekly quiz",
+    "weight": 35
+   },
+   {
+    "label": "Group presentation",
+    "weight": 35
+   },
+   {
+    "label": "Group report",
+    "weight": 15
+   },
+   {
+    "label": "Group exhibition",
+    "weight": 25
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 50,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 25,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22594_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22560",
+  "name": "Introduction to Operations Management",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand and describe the fundamental concepts of operations management and their relevance to organisational performance.",
+   "Apply key operations management tools and frameworks to analyse real-world business scenarios.",
+   "Analyse the relationship between operational decisions and wider economic, environmental, and social implications.",
+   "Evaluate alternative operations strategies in service and manufacturing context using relevant criteria."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Online mid-term test",
+    "weight": 20
+   },
+   {
+    "label": "Final exam",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 33,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 44,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 44,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22560_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22530",
+  "name": "Introduction to Accounting",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Explain and discuss the fundamental concepts underlying the construction of the key financial statements.",
+   "Prepare a set of basic accounts (the 3 key financial statements) for a commercial enterprise.",
+   "Evaluate the financial performance, position and cash flow of an enterprise [based on published financial statements of Public Limited Companies (plcs)].",
+   "Recommend appropriate policies and strategies for funding and managing an enterprise’s resource base, (re)investment requirements and funding needs."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "In-class test",
+    "weight": 30
+   },
+   {
+    "label": "Final exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 32,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 42,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 46,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22530_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22593",
+  "name": "Qualitative Research Methods",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Explain the difference between qualitative and quantitative research.",
+   "Develop a basic qualitative research proposal.",
+   "Explain the underlying assumptions and ethical principles related to research.",
+   "Apply – at a basic level – four distinct qualitative research methods.",
+   "Explain – at a basic level – approaches to data collection and data analysis."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Multiple-choice exam",
+    "weight": 30
+   },
+   {
+    "label": "Final exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 24,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 29,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 72,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22593_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22591",
+  "name": "Personal and Professional Development",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Demonstrate greater self-awareness and self-knowledge through critical reflection on their strengths, values, interests, behaviours and areas for development.",
+   "Explore how personal characteristics, experiences, motivations and relationships influence personal growth, professional effectiveness and career development.",
+   "Evaluate the role of communication, collaboration, leadership and interpersonal effectiveness in professional and organisational settings.",
+   "Develop and articulate a personal approach to ongoing personal and professional development, informed by reflection, feedback and evidence-based perspectives from psychology and organisational behaviour."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Online mid-term test",
+    "weight": 20
+   },
+   {
+    "label": "Final exam",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 44,
+    "category": "Self-study"
+   },
+   {
+    "hours": 54,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22591_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22520",
+  "name": "Principles of Marketing",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Demonstrate a knowledge of the key tenets of the marketing discipline.",
+   "Explain the fundamental concepts, frameworks and approaches used for marketing decision making and practice.",
+   "Understand the core theoretical underpinnings of how consumers behave and how marketing attempts to influence consumer decision making.",
+   "Consider and discuss some of the key challenges, opportunities and emerging trends in marketing theory and practice.",
+   "Discern the extent to which marketing theories, principles and tools can be applied in an environment becoming more and more digitalized."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Individual assessment",
+    "weight": 60
+   },
+   {
+    "label": "Group assessment",
+    "weight": 40
+   }
+  ],
+  "workload": [
+   {
+    "hours": 28,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 24,
+    "category": "Self-study"
+   },
+   {
+    "hours": 34,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 34,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22520_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22510",
+  "name": "Organisational Behaviour",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand a range of psychological factors that influence the behaviour of individuals in organisations such as personality, perception, communication, motivation and learning.",
+   "Understand a range of factors that influence the behaviour and development of groups and teams in organisations and be aware of the nature of leadership.",
+   "Understand the nature and complexity of organisations by exploring issues such as goals, strategy, structure, design, control and development.",
+   "Understand the internal dynamics of organizations including issues such as power and politics, decision making, and ethics/corporate social responsibility.",
+   "Apply scientific theories and research to analyze organisational, team, and individual performance.",
+   "Possess an awareness of the changes that continually impact on individuals and groups and influence the nature of organisations.",
+   "To explain the concept of evidence-based management and to find, understand and use research papers to formulate evidenced based management interventions."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Individual multiple-choice exam",
+    "weight": 50
+   },
+   {
+    "label": "Group consultancy report",
+    "weight": 50
+   }
+  ],
+  "workload": [
+   {
+    "hours": 26,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 54,
+    "category": "Self-study"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 25,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 20,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22510_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU22550",
+  "name": "Introduction To Finance",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the concept of financial management and its importance to organizations.",
+   "Use basic financial mathematics and pricing techniques to value bonds, stocks and other risky assets.",
+   "Appraise capital investments through the use of appropriate methods and techniques.",
+   "Understand the calculation of and relation between risk and return and the importance of managing this relation in corporate decision-making.",
+   "Understand the basic elements of investment, financing, capital structure, management of working capital and dividend decision processes."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "In-class midterm test",
+    "weight": 20
+   },
+   {
+    "label": "Final exam",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures & tutorials"
+   },
+   {
+    "hours": 58,
+    "category": "Self-study"
+   },
+   {
+    "hours": 25,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignments"
+   },
+   {
+    "hours": 20,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/sf/BUU22550_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 2
+ },
+ {
+  "code": "BUU11540",
+  "name": "Fundamentals of Philosophy, Ethics and Social Science",
+  "ects": 10,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Become familiar with the primary philosophical methodology of reasoning and conceptual analysis.",
+   "Become familiar with current issues and methodology in social science, particularly in economics, sociology, and political theory.",
+   "Leverage the conceptual tools of ethics and political theory to frame and understand challenging normative questions in contemporary business contexts.",
+   "Develop critical thinking, reading, and writing skills on contemporary business-ethical debates including the extent of our personal, economic, and political obligations.",
+   "Develop an ability to discuss these challenging issues productively with peers."
+  ],
+  "term": "full year",
+  "assessment": [
+   {
+    "label": "In-class essay",
+    "weight": 30
+   },
+   {
+    "label": "Final exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 44,
+    "category": "Lectures"
+   },
+   {
+    "hours": 22,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 20,
+    "category": "Individual assignments"
+   },
+   {
+    "hours": 88,
+    "category": "Assigned reading and reflection"
+   },
+   {
+    "hours": 20,
+    "category": "Exam prep"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/jf/BUU11540_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-09-09",
+  "yearOfStudy": 1
+ },
+ {
+  "code": "BUU33521",
+  "name": "Management Accounting for Business Decisions I",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Discuss management accounting theories, concepts and methods, including the role of information systems and management accounting in supporting environmental and sustainability-related decision-making, and distinguish between management accounting and financial accounting.",
+   "Identify core cost terms and concepts, and describe the purposes for which cost information may be required.",
+   "Prepare break-even, contribution, and profit-volume graphs, and apply these in single and multiproduct settings.",
+   "Describe and apply the various approaches to pricing, including target-costing and cost-plus pricing.",
+   "Contrast activity-based and traditional costing systems, and explain why traditional systems can produce incomplete or incorrect information.",
+   "Apply selected management accounting techniques to business decisions involving environmental and sustainability considerations."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Continuous Assessment",
+    "weight": 20
+   },
+   {
+    "label": "Final Examination",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 33,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 15,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 55,
+    "category": "Continuous Assessment and Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33521_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33531",
+  "name": "Financial Accounting I",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Demonstrate a detailed and practical understanding of the double entry accounting system and key accounting concepts and characteristics, from recording initial transactions through to the preparation of financial statements.",
+   "Apply double entry to transactions and events relating to each of the elements of financial statements as defined in the Conceptual Framework.",
+   "Demonstrate an understanding of the use of suspense accounts and the correction of errors in the accounting records.",
+   "Understand internal control in the context of the accounting records, and apply this understanding to the preparation/reconciliation of control accounts and the preparation of bank reconciliations.",
+   "Understand incomplete records for sole traders and limited companies, and apply knowledge of double-entry, accounting records and nominal ledger accounts to scenarios to calculate requisite information in incomplete records scenarios.",
+   "Understand and explain contemporary accounting issues, including accounting for nature."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Continuous assessment",
+    "weight": 30
+   },
+   {
+    "label": "Examination",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 33,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 15,
+    "category": "Continuous assessment"
+   },
+   {
+    "hours": 15,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 40,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33531_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33580",
+  "name": "International Governance and Sustainable Business",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Know what the 2030 Agenda and the SDGs are, why they are important and how business can act as a change maker for a sustainable future",
+   "Develop a critical, positive and courageous attitude towards the SDGs and business actions for sustainable development",
+   "Identify and assess interconnections between the SDGs, and challenges and opportunities involved in their implementation",
+   "Recognise and evaluate the role and contribution of business in the transition to sustainable development and its impacts on society.",
+   "Recognize and evaluate business cases for sustainability, sustainable business models and cross-sector partnerships for the SDGs.",
+   "Critically analyse how SDG challenges can be met through solutions-based approaches, nexus-thinking and cross-sector partnerships."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group assignment 1",
+    "weight": 40
+   },
+   {
+    "label": "Group assignment 2",
+    "weight": 60
+   }
+  ],
+  "workload": [
+   {
+    "hours": 30,
+    "category": "Lecture hours (including tutorial hours)"
+   },
+   {
+    "hours": 36,
+    "category": "Preparation for lectures (including reading of assigned materials & active reflection on module content)"
+   },
+   {
+    "hours": 30,
+    "category": "Preparation for group assessment 1"
+   },
+   {
+    "hours": 30,
+    "category": "Preparation for group assessment 2"
+   },
+   {
+    "hours": 0,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33580_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33590",
+  "name": "Business in Society",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Evaluate theories of society and the concepts of the role of business in society.",
+   "Assess the strategic, social and ethical dimensions of corporate social responsibility (CSR), and corporate governance.",
+   "Explain and analyse business ethics and how business engages in partnership with government and responds to global issues.",
+   "Examine the role of stakeholder relationships, strategic philanthropy and community & employee relations to create social value and enhance business legitimacy.",
+   "Apply relevant theories, strategies and tools to consider business responses to global societal challenges that balance social, economic and environmental objectives."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 40
+   },
+   {
+    "label": "Class Participation (including attendance)",
+    "weight": 10
+   },
+   {
+    "label": "Final Exam",
+    "weight": 50
+   }
+  ],
+  "workload": [
+   {
+    "hours": 28,
+    "category": "Lecturing hours (including tutorials)"
+   },
+   {
+    "hours": 22,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 20,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 25,
+    "category": "Reading of assigned materials and active reflection on course content and link to personal experiences"
+   },
+   {
+    "hours": 25,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33590_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33620",
+  "name": "Intro to Fixed Income Securities and Alternative Investments",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Explore various types of fixed-income securities",
+   "Apply portfolio concepts in fixed income securities-management",
+   "Demonstrate flexibilty, adaptabilty and independence in order to engage productively with a changing social, cultural and technological environment.",
+   "Find journal and other material on the library local page using the online databases",
+   "Apply business, fixed income securities' management, financial statement and investment logic to address issues of this module",
+   "Work effectively as an individual and in teams in multi-disciplinary and multi-cultural settings",
+   "Examine derivatives and commodity markets"
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 40
+   },
+   {
+    "label": "Annual Examination",
+    "weight": 60
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33620_Module_Outline_2026-2027.doc",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33700",
+  "name": "Contemporary Marketing Management",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Define, understand, critically evaluate, and apply key marketing management philosophies, concepts, theories, and frameworks.",
+   "Analyse contemporary marketing management challenges, demonstrate curiosity in exploring alternative perspectives, and evaluate alternative responses in complex and uncertain environments.",
+   "Critically assess the opportunities, limitations, and implications of analytical AI, generative AI, and data-driven decision making in marketing practice.",
+   "Exercise informed professional judgement and critical thinking by integrating evidence, theory, data, contextual factors, and AI-generated insights when evaluating marketing decisions.",
+   "Demonstrate future-oriented thinking through the evaluation of innovation, experimentation, service design, and global supply networks.",
+   "Communicate and defend marketing recommendations through written, verbal, collaborative, and technology-supported forms of communication, demonstrating the ability to work effectively with both human and AI-generated insights."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 35
+   },
+   {
+    "label": "Individual Assignment",
+    "weight": 65
+   }
+  ],
+  "workload": [
+   {
+    "hours": 35,
+    "category": "Preparation for weekly classes"
+   },
+   {
+    "hours": 27,
+    "category": "Attendance at class (and tutorials)"
+   },
+   {
+    "hours": 33,
+    "category": "Post-class engagement with class content"
+   },
+   {
+    "hours": 30,
+    "category": "Individual and group assignment preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33700_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33720",
+  "name": "Taxation I",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the role of tax in society, the formulation of tax policy and the ability to analyse and critique tax policies and their implementation",
+   "Understand the Irish income tax, PRSI and USC system, including rules for determining residence and domicile and their impact on the charge to income tax, the various categories of income and tax credits and reliefs available to individuals",
+   "Prepare basic income tax computations which includes a knowledge of the tax treatment of spouses/civil partners",
+   "Ability to calculate the taxable income for a sole trade which includes an understanding the differences between accounting revenues/costs and taxable income/deductible expenses",
+   "Possess a systematic understanding of the various regulations relating to VAT,LPT and Vacant Homes Tax."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 20
+   },
+   {
+    "label": "Examination",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 9,
+    "category": "Tutorials"
+   },
+   {
+    "hours": 22,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 20,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 25,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 32,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33720_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33680",
+  "name": "Investments",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Explain the characteristics and uses of major financial assets, investment vehicles and portfolio management strategies.",
+   "Assess traditional investment theories and pricing models, and evaluate how market imperfections and environmental and social externalities may affect investment decisions.",
+   "Evaluate the relationship between risk, return and the covariance of asset returns, and how these contribute to overall portfolio risk and performance.",
+   "Use financial mathematics to calculate the optimal allocation of investment capital between risky assets such as equity, bonds and alternative assets.",
+   "Apply investment theory and financial market data to evaluate investment opportunities, develop investment strategies and manage portfolio risk",
+   "Critique the theories underlying asset pricing models such as the Single Index Model, the CAPM and Modern Portfolio Theory, and evaluate the principles of sustainable finance in the context of these models."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 30
+   },
+   {
+    "label": "Exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 8,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 25,
+    "category": "Assignment"
+   },
+   {
+    "hours": 50,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 20,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33680_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33801",
+  "name": "Intercultural Management I",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Perform systematic comparative research, allowing them to identify patterns and distinctions of management practices in various cultural settings, and the risks they present",
+   "Have a heightened awareness of how management practices both affect, and are affected by, the cultural environment in which the manager operates",
+   "Critically assess the leading theories and concepts of this field of study",
+   "Develop enhanced cultural awareness and the ability to self-reflect on one's own cultural identity",
+   "Augment an understanding of certain specific cultural contexts, thereby allowing them to become less ethnocentric and more tolerant of other cultures",
+   "Identify cultural etiquette, gestures, and symbols across the globe which will equip them to manage and negotiate at an international level."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Attendance & Class Participation",
+    "weight": 10
+   },
+   {
+    "label": "Individual Assignment",
+    "weight": 55
+   },
+   {
+    "label": "Group Project Report",
+    "weight": 35
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33801_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33803",
+  "name": "Business Analytics",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Explain how each technique covered in the module works and the kind of business question it can answer.",
+   "Build a model using appropriate software and interpret its main outputs, including coefficients, statistical significance and measures of fit.",
+   "Use AI tools effectively and critically when carrying out an analysis, and identify where their output is unreliable or wrong.",
+   "Apply the techniques to business cases and turn the results into a clear, evidence-based recommendation.",
+   "Take account of the ethical, fairness and sustainability implications of data-driven decisions, including social and environmental as well as economic considerations."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Assignment",
+    "weight": 50
+   },
+   {
+    "label": "Individual Assignment",
+    "weight": 50
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 32,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 26,
+    "category": "Individual assignment"
+   },
+   {
+    "hours": 45,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 45,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33803_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33806",
+  "name": "Digital & AI Strategy",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand how digital technologies and artificial intelligence are impacting business.",
+   "Analyse the strategic requirements that shape the deployment of digital and AI initiatives within organizations.",
+   "Evaluate possible digital intervention and change management strategies.",
+   "Apply theoretical frameworks to real-world examples from diverse industries.",
+   "Create comprehensive digital and AI strategy proposals tailored to specific business processes or organisations."
+  ],
+  "term": "semester 1",
+  "assessment": [
+   {
+    "label": "Group Project",
+    "weight": 50
+   },
+   {
+    "label": "Individual mid-term exam",
+    "weight": 50
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 33,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 5,
+    "category": "Tutorials"
+   },
+   {
+    "hours": 35,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 30,
+    "category": "Individual exam preparation (mid-term)"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33806_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33522",
+  "name": "Management Accounting for Business Decisions II",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Possess an up-to-date understanding of the various budgeting techniques available to an organisation.",
+   "Acquire an understanding of management control issues.",
+   "Calculate, analyse and apply variances as an aid to decision-making, and explain the importance of qualitative factors in this area.",
+   "Gain a sound knowledge of the concept of divisionalisation, various divisional performance measures available to an organisation, whilst addressing the problem of short-termism",
+   "Advise senior management on optimal transfer pricing strategies.",
+   "Distinguish between a traditional management accounting system and strategic cost management and understand and apply Life-cycle costing, Environmental accounting in a variety of practical business contexts",
+   "Measure and optimise organisational performance through the use of appropriate strategic performance measurement techniques.",
+   "Distinguish between and critically evaluate traditional performance measurement systems and strategic performance measurement systems."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Final Examination",
+    "weight": 65
+   },
+   {
+    "label": "Group Assignment",
+    "weight": 35
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 22,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 12,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 24,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 45,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33522_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33532",
+  "name": "Financial Accounting II",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Display a sound theoretical knowledge of each of the international accounting standards studied during the year",
+   "Substantiate this theoretical knowledge of the standards by applying it to practical problems and scenarios",
+   "Demonstrate an ability to account for the issues arising in the standards using the double entry accounting system"
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "In-Class Assessment",
+    "weight": 30
+   },
+   {
+    "label": "End of year exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 48,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 48,
+    "category": "Preparation for lectures/tutorials"
+   },
+   {
+    "hours": 0,
+    "category": "Individual assignment"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 48,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 15,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33532_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33660",
+  "name": "Organisational Theory and Organisational Analysis",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Critically assess the major strands of organisation theory and understand how these theories underpin the variety of models, tools and frameworks employed in practice. Students should have a thorough grounding in different ways we understand organisational life and practices",
+   "Understand how concepts such as effectiveness, culture, strategic focus, complexity and power illuminate certain aspects of organising as well as obscuring other aspects. Students should develop a clear understanding of the key concepts which are employed to understand organisations and should be comfortable discussing and debating the appropriate application of these concepts",
+   "Question taken for granted assumptions about how organisations should act and react in variety of settings. The grounding in organisation theory should equip students with critical, reflective approaches to question the merits, wisdom and ethics of different managerial strategies and to question the roles of organisations in society",
+   "Employ a range of theoretical frameworks as lenses to analyse and diagnose organisational challenges across the commercial, nonprofit and public sector realms. Students should be familiar with a variety of approaches to influencing change based on the various bodies of theory.",
+   "Understand the implications of a range of intervention strategies to bring about organisational change and be comfortable engaging in constructive debates with peers about the most appropriate approaches to change in a variety of settings. By better understanding how people perceive the opportunities and challenges they encounter in organisational life, students should be well equipped to provide advice and counsel on appropriate change strategies"
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Final exam",
+    "weight": 60
+   },
+   {
+    "label": "Group project",
+    "weight": 40
+   },
+   {
+    "label": "Class activity",
+    "weight": 10
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33660_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33710",
+  "name": "Consumer Behaviour",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To grasp and know how to apply research methods designed to study actual consumer behaviour in the market.",
+   "To understand, critically evaluate and apply contemporary consumer behaviour theory to make sense of your own consumer behaviour.",
+   "To understand, critically evaluate and apply contemporary consumer behaviour theory to make sense of actual consumer behaviour in the market.",
+   "To appreciate how consumer research is used to inform effective marketing strategy.",
+   "To develop a critical understanding of the role that consumption plays in organising society, and to appreciate some of the broader social, economic, environmental and cultural consequences of this."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Individual Assignment",
+    "weight": 30
+   },
+   {
+    "label": "Group Project",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 24,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 24,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 10,
+    "category": "Individual assignment"
+   },
+   {
+    "hours": 42,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 25,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 0,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33710_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33730",
+  "name": "Taxation II",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Prepare basic income tax computations which includes a knowledge of the tax treatment of married persons (continued) and the taxation of termination payments",
+   "Understand the commencement and cessation income tax rules for businesses and calculate the impact of such on the overall tax liability",
+   "Understand the detailed operation of the capital allowances regime in Ireland, the expenditure which qualifies for tax relief and how the relief is calculated",
+   "Prepare tax computations for capital gains tax and capital acquisitions tax",
+   "Understand the basic principles of corporation tax, including the tax residency rules for companies to aid the preparation of corporation tax computations for companies and groups with a range of income sources and the application of any reliefs available for losses",
+   "Understand the international aspects of certain Irish tax policies and make comparisons between Irish tax law and international equivalents and appreciate basic tax planning.",
+   "Understand the ethical and professional issues facing tax practitioners, including the distinction between tax evasion and tax avoidance; knowledge of the system of Revenue audits, appeals and disputes."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Assignment",
+    "weight": 20
+   },
+   {
+    "label": "Examination",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 9,
+    "category": "Tutorial hours"
+   },
+   {
+    "hours": 22,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 20,
+    "category": "Group assignment with individual element"
+   },
+   {
+    "hours": 22,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 35,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33730_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33760",
+  "name": "Financial Markets and Institutions",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the role of financial markets and institutions in the economy",
+   "Examine the policies employed to mitigate financial risks and crisis",
+   "Examine some of the financial crises that have occurred, their causes and effects",
+   "Describe and evaluate the regulation that has been put in place to prevent future crises.",
+   "Understand the role of central banks in financial stability and the health of financial systems."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Continuous assessment",
+    "weight": 30
+   },
+   {
+    "label": "Final exam",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 8,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 10,
+    "category": "Individual assignment"
+   },
+   {
+    "hours": 15,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 50,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 20,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33760_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33802",
+  "name": "Intercultural Management II",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Perform systematic comparative research, allowing them to identify patterns and distinctions of management practices in various cultural settings, and the risks they present",
+   "Have a heightened awareness of how management practices both affect, and are affected by, the cultural environment in which the manager operates",
+   "Critically assess the leading theories and concepts of this field of study",
+   "Develop enhanced cultural awareness and the ability to self-reflect on one's own cultural identity",
+   "Augment an understanding of certain specific cultural contexts, thereby allowing them to become less ethnocentric and more tolerant of other cultures",
+   "Identify cultural etiquette, gestures, and symbols across the globe which will equip them to manage and negotiate at an international level."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Attendance & Class Participation",
+    "weight": 10
+   },
+   {
+    "label": "Individual Assignment",
+    "weight": 55
+   },
+   {
+    "label": "Group Project Presentation",
+    "weight": 35
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33802_Module_Outline_2026-2027.pdf",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33804",
+  "name": "Social and Environmental Innovation",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Identify the distinctive characteristics and attributes of social innovation, innovating and innovators",
+   "Critically evaluate relevant theory associated with social innovation and social entrepreneurship in local and international contexts",
+   "Analyse initiatives to create social and environmental impact and bring about social and environmental change, and provide critical evaluation and constructive feedback of those initiatives",
+   "Apply the tools and theories of social innovating and social entrepreneurship to new contexts, including new social and environmental issues and challenges.",
+   "Understand how to meaningfully contribute to innovative social business ideas through researching, implementing and analysing impactful action."
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Multiple Choice Exam",
+    "weight": 20
+   },
+   {
+    "label": "Group project",
+    "weight": 80
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lectures"
+   },
+   {
+    "hours": 10,
+    "category": "Tutorials"
+   },
+   {
+    "hours": 8,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 10,
+    "category": "Individual assignment / Exam prep"
+   },
+   {
+    "hours": 30,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 30,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33804_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ },
+ {
+  "code": "BUU33805",
+  "name": "Financial Risk Management",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the major financial risk management issues facing a firm",
+   "Demonstrate how to measure and manage various risks",
+   "Undedrstand the mechanics behind forwards, futures, options and swaps",
+   "Describe and appraise how derivatives can be used to achieve various hedging and speculative strategies"
+  ],
+  "term": "semester 2",
+  "assessment": [
+   {
+    "label": "Mid-Term Examination (Individual)",
+    "weight": 30
+   },
+   {
+    "label": "Final Examination (Individual)",
+    "weight": 70
+   }
+  ],
+  "workload": [
+   {
+    "hours": 22,
+    "category": "Lecturing hours"
+   },
+   {
+    "hours": 18,
+    "category": "Preparation for lectures"
+   },
+   {
+    "hours": 25,
+    "category": "Individual mid-semester exam"
+   },
+   {
+    "hours": 0,
+    "category": "Group assignment"
+   },
+   {
+    "hours": 30,
+    "category": "Reading of assigned materials and active reflection on lecture and course content and linkage to personal experiences"
+   },
+   {
+    "hours": 30,
+    "category": "Final exam preparation"
+   }
+  ],
+  "url": "https://www.tcd.ie/media/tcd/business/pdfs/module-outlines/js/BUU33805_Module_Outline_2026-2027.docx",
+  "capturedAt": "2026-12-20",
+  "yearOfStudy": 3
+ }
+]

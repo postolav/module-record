@@ -1,0 +1,4247 @@
+[
+ {
+  "code": "BENC2009",
+  "name": "Chemical Engineering",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To determine the yield, conversion and selectivity of chemical reactions",
+   "To know some typical chemical industrial unit operations and their application",
+   "To complete energy and mass balances in flowsheets",
+   "To perform some calculations on chemical reactions",
+   "To discuss a circularity challenge of the chemical industry"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2009",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2054",
+  "name": "Investment Analysis and Portfolio Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn to manage portfolio of financial assets.",
+   "Apply to real life cases."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2054",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2110",
+  "name": "Game Theory and Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Knowledge of the main concepts in cooperative and non-cooperative game theory; skills in applying these concepts in economic models."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2110",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2080",
+  "name": "Behavioural Economics (IB/IBE)",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Provide the students with the necessary sensitivity when applying theoretical models.",
+   "Identify the most important concepts describing reasons why humans deviate from behaviour predicted by the commonly used model of the homo oeconomicus."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2080",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2173",
+  "name": "Labour Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understanding the micro- and macro-economic foundation of labour markets",
+   "Understanding the role and impact of different labour market institutions",
+   "Understanding recent developments and policies with respect to labour markets such as technological change, discrimination, immigration, gender and income inequality",
+   "Being able to critically discuss empirical labour market studies"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2173",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2119",
+  "name": "Macro-Finance Policies in the EMU",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "understand the function of the financial system",
+   "understand development on financial markets."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2119",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2063",
+  "name": "Marketing Strategy and Practice",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "In this course we will take the viewpoint of the Chief Marketing Officer (CMO). A CMO is not simply an implementer but rather a maker of organization strategy. More specifically, a CMO is expected to be a leader in defining the mission of a business, in analyzing competitive market situations, in developing business objectives and goals, and in defining customer value propositions and marketing strategies that create value for a business unit as a whole.",
+   "Hence, we will use this perspective to address the issues of (1) defining and developing the strategic goals of the organization; (2) identifying organizational growth opportunities through customer and market analysis (3) formulating product-market strategies; and (4) budgeting marketing, financial and production resources."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2063",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2030",
+  "name": "Global Supply Chain Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2030",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2194",
+  "name": "Society Through the Lens of Economists",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "1. Being able to analyse a wide range of social phenomena from an economic point of view.",
+   "2. Understand how economic theory explains individuals' behaviour, institutions, and society in general.",
+   "3. Being able to read and critically evaluate empirical research analysing these issues.",
+   "4. Understand the problem of endogeneity in empirical research and recognize its implications for establishing causal relationships between variables.",
+   "5. Understand basic econometric tools with which empirical claims about causality can be established."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2194",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2006",
+  "name": "Financial Markets",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand what finance theory says about how risky securities are priced in equilibrium.",
+   "Understand what finance theory has to say about the mix between debt and equity finance for a firm.",
+   "Understand the implications of the previously mentioned points for risky investment valuation.",
+   "Understand dividends: Why do firms pay dividends? Do investors demand dividends? Should dividends matter for the firm or the investor?",
+   "Learn about derivatives and their use as risk management tools by firms and investors."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2006",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2062",
+  "name": "Brand Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learning about the history of brand management",
+   "Developing an understanding of key terms and models in brand management",
+   "Understanding different theories in branding",
+   "Gaining an understanding of the role of brand management in marketing strategy",
+   "Introduction to several topics of brand management",
+   "Introduction to the role of advertising and communication in branding",
+   "Studying how the effectiveness of branding initiatives can be measured",
+   "Learning about new developments in branding",
+   "Actively applying the acquired knowledge by working on a real life branding and communication problem"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2062",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2144",
+  "name": "Technology Entrepreneurship",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Primary goal: To understand how science-based research and technological breakthroughs can be transformed into new business.",
+   "Secondary goals: [1] To develop a solid theoretical understanding of the process of market opportunity identification and evaluation in the context of new technologies. [2] To explore the frontier of current knowledge when it comes to creating value from technological inventions and managing early-stage commercialization processes. [3] To practically apply your knowledge on early stage commercialization efforts. [4] To channel back your practically acquired knowledge into theoretical conceptualizations of the entrepreneurial opportunity identification and evaluation process."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2144",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2160",
+  "name": "Economics and Society in Contemporary Latin America",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand economic issues in contemporary Latin American society in their social, cultural and political context."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2160",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2088",
+  "name": "Decision Support Systems and Business Modelling",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the role and operation of decision support systems.",
+   "Independent development of a decision support system.",
+   "Master programming in Excel and the design of user interfaces in VBA for Excel."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2088",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2025",
+  "name": "Global Supply Chain Management",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The main objective of the course is to provide students with insight into the complexity of global supply chains. In addition to concepts from supply chain management, the course also makes connections with other domains: legislation, financing, engineering. This emphasizes the transdisciplinary aspect of the program and provides students with tools to deal with complexity in supply chains."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2025",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2064",
+  "name": "Operations Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Know the important role and nature of operations management in international business;",
+   "Be able to apply and develop techniques for understanding, design, and management of operations;",
+   "Understand and be able to judge the role and functioning of quantitative models for decision making in the management of operations;",
+   "Be able to derive managerial decisions based on the outcome of these models."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2064",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2024",
+  "name": "Ecosystems",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2024",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1017",
+  "name": "Strategy",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The learning goals for this course are twofold. First, by blending theory, empirical research and practical applications, the course provides students with core concepts, frameworks and analysis techniques in strategy that will help them become managers who make well-reasoned strategic decisions. Second, the course provides students with opportunities to practice and receive constructive feedback about their presentation skills, communication skills and team working skills. At the end of the course, students understand the strategic management process, the importance of the external environment and the internal resources, capabilities and competences of the firm in making strategic decisions, and understand the use of strategic tools and frameworks when formulating business-level and corporate-level strategies. In addition, at the end of the course students are able to give a professional case presentation on the strategy formulation and strategy analysis of a selected company."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1017",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2059",
+  "name": "Management Accounting",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will learn which management accounting systems and techniques are available to provide relevant information for decision making and decision control. They will also learn how to apply them.",
+   "They will be able to know under which circumstances which tools are suitable, and what the consequences from the different tools are."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1,
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2059",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2051",
+  "name": "Business and Politics in Europe",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the role and function of the main EU institutions in the EU legislative decision making process,",
+   "Understand different (national) political systems and how they facilitate interest mediation between actors from government, business and civil society,",
+   "Understand how politics impacts business and the importance of a corporate political strategy",
+   "Understand why and how business (can) influence the EU legislative decision making process, for instance through lobbying",
+   "Understand the political and economic background, causes and consequences of the Euro crisis",
+   "Understand the importance of legitimacy for a functioning European democracy and how this is challenged by populist parties and the Brexit",
+   "Understand the corporate social responsibility and ethical issues of doing business in Europe The academic skills that you will develop in this course are:",
+   "To develop and structure your own arguments, based on existing academic, theories, knowledge and facts, and to present those in writing (essay & paper) and speaking (discussions & presentation)",
+   "To analyse complex societal issues from various perspectives in order to create new insights and knowledge (rather than simply re-producing, concepts, definitions and arguments as presented in the literature)",
+   "To develop open-mindedness for other people’s perspectives & contradicting views",
+   "To read, critically reflect on and integrate the insights and arguments as presented in journal articles (rather than academic textbooks)",
+   "To navigate and master (challenging) inter-disciplinary readings from various social science disciplines (political science, sociology economics, business & management)",
+   "To lead and contribute to open discussions which do not always lead to a single answer",
+   "To effectively work together with students from other cultural and academic backgrounds"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2051",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2017",
+  "name": "Design of Tax Systems",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Apply acquired economic competencies to the design of tax systems."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2017",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2061",
+  "name": "ERP and Business Intelligence Systems",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the costs and benefits of modern enterprise systems",
+   "Understand the managerial challenges associated with the selection, implementation and use of enterprise systems in organisations",
+   "Be familiar with the basic Business Intelligence process, the impact of Big Data and other emerging technologies",
+   "Understand the ethical issues surrounding the use of data as a corporate asset",
+   "Critically assess organizational IT initiatives to identify shortcomings",
+   "Work in a team to analyse business cases"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2061",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2012",
+  "name": "Management of Operations and Product Development",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will acquire up-to-date knowledge of theories, frameworks, typologies, and methods that are relevant in the context of the production, transportation, and management of new products and will connect theories with practice by engaging in discussions of real-world issues.",
+   "To realize the above learning objectives, effective communication, feedback, and teamwork will be the key. As a result, students will sharpen their interpersonal competences in an international professional context."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2012",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2012",
+  "name": "Public Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The goals of this course are to (i) acquire a structured insight into the important role of the state in modern market economies, (ii) learn about the functioning and performance of the state and its interactions with markets, and (iii) understand and critically reflect upon recent developments and discussions concerning issues of the public sector like inequality, taxation, or climate protection."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2012",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2027",
+  "name": "International Business",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "develop understanding of theoretical and empirical issues in international business;",
+   "apply theory to real world cases;",
+   "advance teamwork and communication skills."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2027",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2067",
+  "name": "Comparative Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Studying of management in different contexts and different international contexts more in particular.",
+   "Examine and compare management practices across countries, institutional environments and cultures. That also incorporates the different contexts that different industries and different professional and functional backgrounds provide.",
+   "Provide students with comprehensive knowledge of various management styles practiced by managers in different countries and different business contexts, with the aim of preparing students to manage different organisations successfully.",
+   "Develop an awareness of the concepts of culture and institutions and their pervasive and hidden influence on behaviour in organisations, particularly with respect to management and management practices.",
+   "Become familiar with the types of situations and issues that managers confront when working internationally or in otherwise diverging contexts (e.g., functional areas, professions and industries) and to appreciate the impact of working in a different context on one's personal behaviour."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2067",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2065",
+  "name": "Global Transportation Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The course Global Transportation Management provides a detailed introduction into different transportation modes and their applicability in single – and multimodal contexts. The course stimulates critical thinking and own opinion formation. By encouraging students to actively shape form and content of multiple tutorial sessions in repeated facilitation settings, social skills, communication skills, character traits, attitudes complement the hard skills developed. The comparatively high proportion of exchange students contributes to the achievement of the aforementioned goals in an inherently international classroom setting."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2065",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2103",
+  "name": "Economic Psychology",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Acquiring a structured insight into the important roles of psychological factors and processes in judgment and decision-making of economic agents.",
+   "Learning about the relations between psychology and economics",
+   "Learning about practical implications of insights into behavioral regularities"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2103",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1029",
+  "name": "Fundamentals of Supply Chain Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students obtain basic insight in operations and Supply Chain Management",
+   "Students understand relations between OSCM with other functions of the organization",
+   "Students apply operations and supply chain insights in an analysis of a real company",
+   "Students practice and receive constructive feedback about their role as discussion leader",
+   "Students apply basic project management skills"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1029",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2153",
+  "name": "History of Economic Thought",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The course has various objectives. First of all, it enables the student to understand the history of their field of study, economics. Second, it gives the student another chance to learn about economics, to see how economic theories have been developing and how they are improved upon (and sometimes are not). Third, it shows the student how theories fit into the proper historical and economic context. Economics is a social science and therefore adapts to the current issues and needs within society. Fourth, the course gives the student the opportunity to learn from the greatest thinkers of economic science. How did they see the world and how did they analyze the economic problems they were faced with? Finally, the course improves critical thinking by setting past and current economic theories in their proper perspective."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2153",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2093",
+  "name": "International Competition Policy",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The course is an introduction into the objectives and implementations of Competition Policy. Students will be introduced to antitrust institutions all over the world with some emphasise on the European Union, its member states, and the US. Participants will learn how to evaluate the goals and their legal implementation from an economic point of view. Such an (empirical and theoretical) economic analysis enables participants to criticize existing Competition Law and to suggest improvements. These findings will be applied to landmark antitrust cases and ongoing controversies among competition policy scholars."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2093",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2193",
+  "name": "Economics of Transition and Resilience",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Teach students about the economics of transition and resilience.",
+   "Understand the relevant phenomena and discuss the importance of resilience at the individual, firm (micro) and economy wide (macro) level as well as understand why rationally bounded agents and competitive markets cause resilience to be less than efficient.",
+   "Design feasible policies and institutional reforms that can promote resilience at one of the levels identified above."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2193",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1053",
+  "name": "Economics and Global Challenges",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To introduce students to the relevance of economics in addressing societal challenges.",
+   "To explore economic tools and concepts for understanding behavior, market outcomes, and strategic interactions.",
+   "To provide a foundation for identifying and analyzing problems using economic frameworks.",
+   "To prepare students for follow-up courses that expand on theoretical and empirical analysis."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1053",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2172",
+  "name": "Diversity in Entrepreneurship",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Develop a solid theoretical understanding of how diversity in gender, age, race or context influence opportunities and challenges in initiating and exploiting entrepreneurial ventures and intrapreneurial contexts."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2172",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2008",
+  "name": "Corporate Governance",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Gain a comprehensive overview of the myriad of issues, both theoretical and practical, arising out of the current international debate on creating effective corporate governance.",
+   "Develop a deep understanding of the key elements of corporate governance",
+   "Acquire general knowledge of institutional differences in corporate governance as well as a general appreciation of many different codes of best practice worldwide.",
+   "Learn how to apply your knowledge and understanding of corporate governance to real-world problems.",
+   "Provide well-informed advice and judgments based on relevant academic research.",
+   "Learn how to effectively communicate knowledge, advice and judgments on various corporate governance issues."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2008",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2022",
+  "name": "Management of Operations and Product Development",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will practice managerial skills and mathematical/statistical methods necessary to optimize the decisions involved in product development and management of operations."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2022",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2022",
+  "name": "Financial Markets",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand what finance theory says about how risky securities are priced in equilibrium.",
+   "Understand what finance theory has to say about the mix between debt and equity finance for a firm.",
+   "Understand the implications of the previously mentioned points for risky investment valuation.",
+   "Understand dividends: Why do firms pay dividends? Do investors demand dividends? Should dividends matter for the firm or the investor?",
+   "Learn about derivatives and their use as risk management tools by firms and investors"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2022",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2055",
+  "name": "Responsible Financial Management and Policy",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The main goal of this course is to provide students with a thorough understanding of major topical areas in financial management, including an overview of the most recent developments and the ways they are integrated into corporate practice. Students will learn how to evaluate major strategic corporate and investment decisions and to understand capital markets and institutions from a financial perspective."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2055",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2021",
+  "name": "Global Business",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "to understand a number of crucial theoretical, empirical and managerial issues in international business strategy;",
+   "to develop the ability to apply theory to real world companies and to find possible solutions;",
+   "to develop skills to understand and analyze information from real life companies from their annual reports and economics press, and combine it with the theoretical insights obtained;",
+   "to develop the ability to critically assess the usefulness of competing or complementary theories and to decide yourself what is important;",
+   "to develop a helicopter view on study material;",
+   "to develop skills working in international teams;",
+   "to manage time;",
+   "to employ academic writing skills."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2021",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2178",
+  "name": "Responsible Data Use",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students understand the philosophy, ethics, and socio-economics of digital technologies, Students understand and learn social/ethical dilemmas, research integrity and legal boundaries in data use,",
+   "Students gain an overall awareness of responsibility in data sciences, learn to implement responsible data analytics projects.",
+   "Students critically assess academic papers/projects through ethical research conduct and investigate research misconduct on data.",
+   "Students have a comprehensive understanding of research integrity, academic ethics and data security.",
+   "Students understand and  evaluate the societal implications of changes induced by new technologies, identification of biases and moral issues in the data, or in the algorithms, e.g., in machine learning.",
+   "Students design a data analytics project from scratch and implement it through the perspective of responsible data use, writing policy reports (on security, integrity etc).",
+   "Students work within agile teams that communicate effectively and achieve deliverables fast and efficiently."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2178",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2005",
+  "name": "Industrial Organisation",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The objectives of the course are:",
+   "To develop understanding of core concepts and theories in industrial organization.",
+   "To develop understanding of how industry structure and strategic firm behaviour affect market performance and the welfare of society.",
+   "To develop skills in searching for, and making good use of, information and data on firms and industries and carry out basic research.",
+   "To develop teamwork and presentation skills."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2005",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2020",
+  "name": "Corporate Governance",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Gain a comprehensive overview of the myriad of issues, both theoretical and practical, arising out of the current international debate on creating effective corporate governance.",
+   "Develop a deep understanding of the key elements of corporate governance",
+   "Acquire general knowledge of institutional differences in corporate governance as well as a general appreciation of many different codes of best practice worldwide.",
+   "Learn how to apply your knowledge and understanding of corporate governance to real-world problems.",
+   "Provide well-informed advice and judgments based on relevant academic research.",
+   "Learn how to effectively communicate knowledge, advice and judgments on various corporate governance issues."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2020",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2094",
+  "name": "Behavioural Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Provide the students with the necessary sensitivity when applying theoretical models.",
+   "Identify the most important reasons why humans deviate from behaviour predicted by the commonly used model of the homo oeconomicus.",
+   "Understand formal modelling of deviant behaviour."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2094",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2165",
+  "name": "Managerial Finance and Accounting",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand what finance theory says about the choice between debt and equity finance for a firm. Compare these theoretical predictions with corporate reality.",
+   "Understand a firm's payout policy: Why do firms pay dividends? Do investors demand dividends? Should dividends matter for the firm or the investor? How do dividends compare to share repurchases?",
+   "Learn about derivatives, their pricing and use by firms and investors.",
+   "Identifying what the costs of different business activities are",
+   "Decision making using cost-benefit guidelines. What is the most profitable way of organizing my business? What kind of information is relevant for certain decisions, and which kind is not?"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2165",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2117",
+  "name": "Information in Individual and Collective Decision Making",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The students will gain insights on the role of information in decision-making by individuals and groups, and on its impact on market interactions."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2117",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2130",
+  "name": "Technology, Labour and Inequality",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To understand:",
+   "The economic fundamentals of how technology changes the labour market, in particular “information” technologies such as computer systems and artificial intelligence.",
+   "How technology can change the demand for high and low skilled labour, and how it affects wages.",
+   "How technology changes structures of organisations",
+   "To analyse and explain the rising economic inequality in recent decades",
+   "Understand how to use economic models to understand the labour market",
+   "To analyse and present cases and examples by using real life data"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2130",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2010",
+  "name": "Accounting",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn how to prepare financial statements (income statement, balance sheet, cash flow statement) using International Financial Reporting Standards (IFRS).",
+   "Understand how managerial judgement plays a role in selecting accounting methods and measurement.",
+   "Identifying what the costs of different business activities are.",
+   "Decision making using cost-benefit guidelines. What is the most profitable way of organizing my business? What kind of information is relevant for certain decisions, and which kind is not?",
+   "Analyzing why cost-benefit estimations do not turn out to be as planned (Budgeting and variance analysis). Where did we go wrong and who is responsible for it?"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2010",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2031",
+  "name": "The Psychology of Professional Learning and Development",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "You will explore and apply theoretical concepts of cognitive psychology to develop an understanding about what enables professionals to become top performers in their field. Throughout the course, you will develop the skill to apply theoretical concepts to(business) practice, cases, as well as to your own experiences and educational situation. This transfer will be done through modeling complex situations and formulating specific implications and recommendations. You will also learn to manage your own and others' learning with a special emphasis on feedback-seeking."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2031",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2068",
+  "name": "Strategic Management of Technology and Innovation",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Technological change and innovation have to be managed by firms. In this course we will explore what main challenges firms face in their technological change and innovation activities and which concepts, techniques, tools and management processes are helpful to successfully advance technological change and innovations."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2068",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2015",
+  "name": "Institutional Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Acquiring a structured insight into the important role of institutions in the performance of the economy",
+   "Learning about the crucial roles of imperfect information, bounded rationality, transaction costs and property rights in the functioning of the economy",
+   "Being able to apply the above insights to real-life developments in the economy"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2015",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2143",
+  "name": "Globalisation Debate",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will become familiar with the economic dimension of globalisation. Having completed this course, students will be able to:",
+   "understand the economic impact of global issues",
+   "understand how globalisation matters for firms’ strategies and policy",
+   "evaluate global economic governance and policies",
+   "get acquainted with issues specific to emerging markets"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2143",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2100",
+  "name": "Crisis Management in Organisations",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the nature and types of organizational crises;",
+   "Discuss the possible outcomes of organizational crises;",
+   "Recognize how individual, social/organizational/cultural, and technological factors have contributed to the  emergence of organizational crises;",
+   "Explain which factors help in preventing organizational crises;",
+   "Explain which factors help in containing and resolving organizational crises;",
+   "Appreciate the role of individual/group decision-making, communication, and leadership in the crisis management process."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Take home exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2100",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1038",
+  "name": "Accounting and Financial Reporting",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn how to prepare financial statements (income statement, balance sheet, cash flow statement) at an introductory level using International Financial Reporting Standards (IFRS).",
+   "Understand how managerial judgement plays a role in selecting accounting methods and measurement.",
+   "Learn how to analyze and interpret financial statements.",
+   "Understand how managerial incentives, managerial judgement, auditing and corporate governance affect the quality of financial statements."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1038",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2024",
+  "name": "Marketing Research and Supply Chain Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The course aims to develop a better understanding and awareness of how marketing research and supply chain management are inherently linked. Fulfilling customer needs and achieving customer satisfaction requires customer research to inform customer-centric supply chain orientations."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2024",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2023",
+  "name": "Managerial Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The course objectives are",
+   "To learn to analyse managerial decision making from the perspective of game theory;",
+   "To learn to model various economic situations as games;",
+   "To learn to find equilibria of these games and reason about their properties;",
+   "To learn that equilibria in these games are not always intuitive and that bounded rationality and psychological biases may lead people to deviate from the rational economic predictions.",
+   "To learn to apply game-theoretic intuition to real-life problem"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2023",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2043",
+  "name": "Services Marketing",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The general objective of this course is to introduce the different characteristics of services and their particular consequences for marketing. On the one hand, this will be accomplished by studying the literature (the course textbook and selected articles). On the other hand, a major emphasis will be placed on presentations in which teams of participants are expected to lead the discussion on various service marketing themes and real-life cases. In addition, students will work in teams on a real-life services marketing project. By these means, students should obtain an in-depth insight into the literature on the marketing of services and at the same time develop a (hands-on) feeling for conducting research in this area. Would-be participants should be aware of the fact that this course requires a considerable amount of planning, effort, and inventiveness."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2043",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2019",
+  "name": "Banking",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To understand the functioning of financial (sub)markets (e.g. capital and money market) and their role and function in the overall economic framework;",
+   "To get a basic understanding of the functions of a central bank and monetary policy;",
+   "To understand the essentials of banks and to get a basic understanding of their operations; to learn about the main developments in the (international) banking sector;",
+   "To understand the basics of financial risk management and the role of both macro-prudential and micro-prudential supervision; to get a basic understanding of financial stability issues."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2019",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2070",
+  "name": "International Financial Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The objective of the course is to introduce students to the fundamentals of international finance, international asset allocation and international financial management."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Take home exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2070",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2026",
+  "name": "Environmental Science and Technology",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will be able to:",
+   "Describe in their own words current environmental challenges and the science that underlies them",
+   "Describe a broad range of potential technological solutions to these environmental challenges, whilst demonstrating critical understanding of their benefits and limitations",
+   "Analyse and evaluate scientific and engineering literature to determine the key messages",
+   "Confidently present complex scientific and engineering content in a professional manner"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Portfolio",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2026",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2072",
+  "name": "Systems Analysis and Design",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "All businesses and Organisations develop or buy information systems. While the main purpose of these systems is to store and retrieve information, each system is unique and meets a different demand. In order to build properly functioning systems, it is essential that all requirements of the new information systems are analysed and translated into blueprints for future system implementations. This course will provide you with the necessary insights, and teach you the skills and methodologies to analyse and design information systems.",
+   "Graduates have academic, evidence-based knowledge and understanding of theories, methods and tools in business/economics.",
+   "Graduates can apply their knowledge and understanding to identify and solve real life business/economic problems. This includes demonstrating analytical skills and a problem-solving attitude.",
+   "Graduates can effectively function in a multicultural environment and work in multicultural teams. This includes demonstrating interpersonal skills and a high proficiency of English."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2072",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2014",
+  "name": "International Trade",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn various traditional and modern theories about why countries trade",
+   "Learn who is affected and how by trade",
+   "Learn how trade policies may be used to change the outcomes of trade",
+   "Apply micro-economic tools to international economic problems"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2014",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2017",
+  "name": "B2B Marketing",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn about the nature and value of market orientation vs. other firm orientations; the development of marketing capabilities and assets, understand principles such as market learning, customer relationships, alliances, dynamic distribution channels strategies.",
+   "Understand how to align the organization to the market (processes, capabilities, and structure)."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2017",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1018",
+  "name": "Macroeconomics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn how to analyse the macroeconomic performance of a country",
+   "Learn to understand how to interpret and understand various types of macro economic policy",
+   "Understand current discussions about fiscal and monetary policy",
+   "Training in presentation- and team-skills"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1018",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2014",
+  "name": "Sustainable Development",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The main objective of this course is to understand the principles of sustainable development by understanding the possibilities, constraints and interactions of its academic definitions, decision-making tools and practices. Students will gain familiarity with applying tools and methodologies in a variety of settings (e.g. fieldwork and modelling). The course will use a social-cultural, ecological and economic perspective on the concept of Sustainable Development, at different spatial and temporal scales, and in different contexts (e.g. climate change, health, food forest, business models). The course will consist of lectures, practical sessions, the discussion of assigned reading materials in small groups, and case studies to review the application of particular concepts and methods in a private, public or scientific setting. By the end of the course students will:",
+   "have grasped the historical, socio-economic, political and environmental fundamentals of the concept of sustainable development;",
+   "appreciate the contested meaning of sustainable development from a variety of perspectives;",
+   "be able to translate the general concept of sustainable development to a range of business, topical and spatial contexts;",
+   "appreciate the use of the selected approaches in implementing and measuring sustainable development;",
+   "be able to work as a team member on the practical implementation of sustainable development strategies."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2014",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2005",
+  "name": "Biotechnology",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Describe how biological systems are built and the basic principles of molecular biology",
+   "Explain the relationship between genotype, phenotype and environment",
+   "Illustrate the latest techniques and approaches used in biotechnology",
+   "Give examples of commercially successful biotechnological processes in different fields of application",
+   "Present about a scientific topic to an audience of peers"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Computer test",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2005",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2003",
+  "name": "Management Information Systems",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The purpose of this course is:",
+   "To give students an understanding of the role of information technology (IT) in organisations.",
+   "To give students an understanding of the challenges of managing technology.",
+   "To provide students with a thorough knowledge of different types of IT applications."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2003",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2209",
+  "name": "Strategic Management in an Uncertain and Dynamic World",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "By the end of the course, students will be able to:",
+   "1.\tAnalyze external and internal environments to identify strategic opportunities and threats.",
+   "2.\tDevelop and apply strategic frameworks to manage complex, uncertain contexts and propose innovative strategic initiatives.",
+   "3.\tTo collaborate effectively with others."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2209",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2007",
+  "name": "Management Information Systems",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "After completing this course, students should be able to:",
+   "Explain what the major current and emerging technologies are that are revolutionising business information systems, and their significances",
+   "Identify potential pitfalls and trade-offs in the application of emerging IT technologies to business information systems and business intelligence",
+   "Critically evaluate uses of cutting-edge IT infrastructures in existing businesses",
+   "Assess the current state of design of a business IT infrastructure and recommend strategies for improving it to help businesses achieve their objectives",
+   "Fully explain the rationale for solutions suggested to improve business operations through the use of emerging technologies"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2007",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2010",
+  "name": "Microeconomics: Choices, Markets and Welfare",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The objective of this course is to finish the coverage of standard microeconomics topics, and to make a step towards a more formal approach. In particular, you will see how simple mathematical models can be helpful in acquiring a deeper and more precise understanding of economic mechanisms and processes. The course provides a good basis for the discussion of more specialised topics later in your study.",
+   "The point of departure is the individual choice behaviour of market participants, the learning objective an analysis and assessment of the resulting market allocation under various circumstances."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2010",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2108",
+  "name": "Economics of Uncertainty and Information",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Get familiar with the microeconomic theory of uncertainty and information, its conclusions, limitations, and main applications;",
+   "Acquire a working knowledge of techniques to analyze problems of choice under uncertainty and of asymmetric information."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2108",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2060",
+  "name": "Digitalisation and Organisations",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Develop an awareness and understanding of key principles, theories, and technologies related to the management of information & digitalization",
+   "Obtain experience in applying information management concepts to address substantive, real-world information management issues",
+   "Appreciate how empirical research can guide efforts to address real-world information management issues",
+   "Foster ability to communicate business issues to technical audiences and complex technical issues to non-technical audiences.",
+   "Graduates have academic, evidence-based knowledge and understanding of theories, methods and tools in business/economics.",
+   "Graduates can apply their knowledge and understanding to identify and solve real life business/economic problems. This includes demonstrating analytical skills and a problem-solving attitude.",
+   "Graduates can inform judgments on theoretical and practical business/economic issues.",
+   "Graduates can effectively communicate both to specialist and nonspecialist audiences. This includes demonstrating strong presentation skills, project- management skills and interpersonal skills."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2060",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2091",
+  "name": "Market Design",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Being familiar with the game theoretic analysis of classical single-item auctions;",
+   "get insight in recent and classical auction literature and learn to interpret the main results;",
+   "be aware of the most important issues of auction design and how they can be addressed in various contexts;",
+   "learn how to set up an auction design for a particular application."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2091",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2048",
+  "name": "Organisational Behaviour",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "This course on Organisational Behaviour is meant to provide students with solid, evidence-based, and actionable knowledge on organisational behaviour. Organisational Behaviour, in a nutshell, investigates why people in organisations behave the way they do. After the completion of the course, students should be familiar with Organisational Behaviour theories; be able to read, understand, and critically evaluate Organisational Behaviour research findings including conceptual and empirical work; and be able to apply Organisational Behaviour concepts when diagnosing and solving business problems."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2048",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2009",
+  "name": "Marketing Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Marketing Management focuses on the development of a better understanding of core marketing issues through the analysis of real-life marketing problems and marketing decision-making in an international context."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2009",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2138",
+  "name": "Job Performance and the Employment Relationship",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understanding of a firm's trade-offs I recruiting, rewarding and developing workers",
+   "Understanding trade-offs in job design and allocation of workers to tasks and jobs",
+   "Understanding of the economic principles that can be used for these and related HRM decisions and policies",
+   "Skills how to use and refine such personnel policies in the practice of a firm"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2138",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2057",
+  "name": "Internal Control and Accounting Information Systems",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the concept of quality of information and the importance of this concept.",
+   "Understand the role of internal control in producing information of high quality, in promoting the efficiency and effectiveness of an organisation's operations, and compliance with laws and regulations.",
+   "Understand how risk analysis forms the basis of designing, evaluating and improving internal control systems.",
+   "Learn about the different organisational processes within organisations, and learn how to design internal controls for each of these processes.",
+   "Learn about controls that specifically apply to Information Technology (IT) and integrate these into each of the business processes.",
+   "Learn how to use process mining to design, evaluate and improve internal control (including control of IT) in business processes.",
+   "Graduates have academic, evidence-based knowledge and understanding of theories, methods and tools in business/economics.",
+   "Graduates can apply their knowledge and understanding to identify and solve real life business/economic problems. This includes demonstrating analytical skills and a problem-solving attitude.",
+   "Graduates can inform Judgments on theoretical and practical business/economic issues.",
+   "Graduates can effectively communicate both to specialist and nonspecialist audiences. This includes demonstrating strong presentation skills, project- management skills and interpersonal skills.",
+   "Graduates have largely self-directed learning skills and the ability to regulate their own learning process.",
+   "Graduates have a professional attitude. This includes demonstrating an open mind, proactive behaviour, critical reflection and accountability.",
+   "Graduates can effectively function in a multicultural environment and work in multicultural teams. This includes demonstrating interpersonal skills and a high proficiency of English.",
+   "Graduates show social responsibility. This includes demonstrating awareness for academic and scientific responsibility in a broader social or ethical context."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2057",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2166",
+  "name": "Neuroeconomics: Decision Making and the Brain",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students will recognize different disciplinary approaches to understand human decision-making and compare these to the interdisciplinary approach of Neuroeconomics. They will summarize different models within the area of Neuroeconomics and apply them to various decision-making domains. Students will also learn to critically evaluate existing studies."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2166",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2016",
+  "name": "Strategic Management of Technology and Innovation",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "This course aims to equip students with competencies related to strategic management of innovation, these competencies include:",
+   "(1) Holism: Making connections between different ideas, concepts and goals forms the heart of strategy, innovation, renewal, and entrepreneurship. This course exercises students' whole system thinking skills and intellectual ability to make connections.",
+   "(2) Co-creation: The defining quality of innovative systems is co-creation between research, business, governments, and the non-profit sector. Situations that require co-creation are often complex, uncertain and no two projects are alike. This course addresses such real-life business situations to co-create a novel point of view. Multidisciplinary teams will co-create and collaborate on concepts and ideas that will shape the future of business in the fast-changing world of technology and innovation.",
+   "(3) Solution-oriented thinking: Academic education tends to focus on the craving for certainty and perfectionism. We run econometric tests to check for every assumption we make. While the routine to test every mental step we make is good about academics, it is also a pitfall. In real life, we work with what we have. Problems are there to be solved with all the available tools, both those from this course and from others, as well as from prior experience and tools from every student who joins in the exercise.",
+   "In other words, the main objective is that after having accomplished the course, students can go beyond the studied concepts. They should be able to translate the concepts and theories into real-life solutions in various contexts and situations, i.e., they should be able to generalize the learned material, extend their problem-solving skills, and prove creativity. Think \"outside of the box\" by building a bigger box to think inside of!"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2016",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2013",
+  "name": "Economic Growth and Institutions",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Develop basic historical knowledge about the process of productivity growth since the Middle Ages.",
+   "Introduction to the standard neoclassical (Solow) growth model and some augmentations, and basic endogenous growth models.",
+   "Applying empirical techniques to analyse the process of productivity growth."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2013",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2147",
+  "name": "Social Entrepreneurship",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "On the successful completion of this course you should be able to:",
+   "1.\tCritically reflect on social and environmental entrepreneurship theory and practice",
+   "2.\tIdentify and evaluate social and environmental entrepreneurship opportunities",
+   "3.\tDevelop a strategy for a social/environmental enterprise",
+   "4.\tConduct primary research and analyse primary and secondary data in the field of     social and environmental entrepreneurship",
+   "5.\tPrepare and present documentation to pitch a novel enterprise idea",
+   "6.\tLearn to cope with the chaos and complexity of doing social and environmental entrepreneurship in the real world"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Portfolio",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2147",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2040",
+  "name": "Macroeconomics and Economic Policy",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Deepening of (open economy) macroeconomic models for the short- and medium-run",
+   "Deepening the understanding of macroeconomic stabilisation policy in open economies",
+   "Relating macroeconomic theories to stylised facts and empirics"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2040",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2148",
+  "name": "Innovation in Business and Economic Growth",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "This course looks at the role of innovation in the modern economy. The main goal of the course is to understand how firms’ innovation strategies affect (and are affected by) the economic, technological and social context which surrounds them. To achieve this goal students are required to write (in small groups) a business case which focuses on defining an appropriate innovation strategy for an existing or start-up firm depending on four different hypothetical scenarios which might characterize the Netherlands’ economy and society in 2040."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Take home exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2148",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2056",
+  "name": "Intermediate Financial Accounting",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understanding the sources and implications of international differences in accounting approaches,",
+   "Becoming familiar with IAS/IFRS, but more importantly,",
+   "Developing the conceptual knowledge of financial accounting in order to facilitate the understanding (i) of current financial accounting practice, (ii) of why IAS/IFRS prescribes certain accounting methods,  (iii) of why other standard setters (such as the US FASB) may have chosen to prescribe alternative methods, (iv) of how financial statements may be used to base business decisions on."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2,
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2056",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1026",
+  "name": "Finance",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn how capital markets function.",
+   "Apply knowledge to financial problems, capital budgeting and investment decisions."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1026",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1010",
+  "name": "Microeconomics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the basic concepts and tools from microeconomics, such as opportunity costs, models and “marginal” analysis.",
+   "Learn to recognize the potential of these tools in practical applications.",
+   "Learn to apply basic mathematical tools to help modelling economic problems."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2,
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1010",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2001",
+  "name": "Macroeconomics and Finance",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand and use the concepts of nominal, real and effective exchange rates",
+   "Understand and use arbitrage (parity) relations in foreign exchange",
+   "Understand and use short-run and long-run exchange rate determinants",
+   "Understand and use a simple IS-LM-FX model for a small open economy under fixed and floating exchange rates",
+   "Understand and use the IS-LM-FX model for short-run macroeconomic policy analysis",
+   "Understand and use the differences and similarities between a fixed exchange and a monetary (currency) union",
+   "Compute the return and volatility of stocks and portfolios of stocks",
+   "Understand the (theoretical) trade-off between risk and return, and how to select an efficient portfolio",
+   "Understand the (assumptions behind the) CAPM and its practical use",
+   "Estimate CAPM betas for different industries using time series data and their relation to risk-return trade-offs",
+   "Compute the cost of capital for a firm or an investment opportunity",
+   "Understand multifactor models of risk, e.g. the Fama-French-Carhart model",
+   "Compute the value of a firm and understand the Law of One Price",
+   "Understand the (assumptions behind the) Modigliani-Miller (MM) theorem",
+   "Understand how deviations from MM affect the optimal capital structure",
+   "Understand the valuation and use of financial options in risk management"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2001",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2163",
+  "name": "Human Resource Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Familiarize students with theories and academic research in the area of HRM.",
+   "Assist students in exploring the relationships between HRM and the organisational context.",
+   "Introduce students to managerial problems in personnel management and strategic HRM.",
+   "Enable students to handle the diagnosis and analysis of events and problems in which HRM plays a role, and to use this knowledge for suggesting, comparing, and evaluating problem solutions."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2163",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2208",
+  "name": "Actuarial Sciences",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand and compute life insurance and life annuity (including pension) contracts.",
+   "Understand and work with the basics of utility theory and (re-)insurance, individual and collective loss models, and ruin theory."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2208",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2081",
+  "name": "Ethics, Organisations and Society",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "This course is designed to provide a reflection on the responsibilities of business organisations in society and on the role of managers and professionals in clarifying, discussing, and implementing these responsibilities. The course aims to:",
+   "Provide a deeper understanding of the role and conduct of business in society,",
+   "Explain concepts of ethics, responsibility, sustainability, leadership, and social entrepreneurship,",
+   "Discuss with fellow students the ins and outs of these relevant concepts,",
+   "Apply the accumulated knowledge in practical case studies and through personal reflection."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2081",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2109",
+  "name": "Network Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn and understand the basic economics of network technologies",
+   "Understand formation and ecolution of networks",
+   "Learn difference between different network structures",
+   "Learn about pricing and economics of network goods",
+   "Understand issues relating network technologies and business strategies",
+   "Understand effects of network technologies on competition and competition policy"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2109",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2106",
+  "name": "Operations Research",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Application of deterministic and stochastic techniques to theoretical and practical optimisation problems in OR."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2106",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC1009",
+  "name": "Economics and Business",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Insight in basic economic concepts and tools, and the ability to apply them to the real world."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC1009",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2089",
+  "name": "Forecasting for Economics and Business",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the importance of knowing the mechanisms that generate univariate time-series data.",
+   "Learn the basic tools for making forecasts including software (E-Views).",
+   "Learn and understand methods to investigate dynamic characteristics of time-series data.",
+   "Gain practical experience in analysing, modelling and forecasting a time series and reporting the results in course paper."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2089",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2053",
+  "name": "Alternative Assets",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Introducing students to the main categories of alternative investments, including real estate, infrastructure, private equity, private debt, hedge funds, derivatives, securitized products, cryptocurrencies, and collectibles.",
+   "Providing students with insight into their valuation, risk characteristics, and applications in investment and portfolio strategies."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2053",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2006",
+  "name": "Operations and Supply Chain Management",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Know the important role and nature of operations management in international business",
+   "Be able to apply and develop techniques for understanding, design, and management of operations",
+   "Understand and be able to judge the role and functioning of quantitative models for decision making in the management of operations",
+   "Be able to derive managerial decisions based on the outcome of these models"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2006",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2045",
+  "name": "Digital Supply Networks",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand recent digitization processes.",
+   "Gain preprataion with the conceptual tools to manage future in supply chain, marketing and strategy innovations."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2045",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2025",
+  "name": "Quantitative Business",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn to recognize the opportunities to apply basic tools from mathematics and inferential statistics in business.",
+   "Learn to implement statistical tools using the statistical software package SPSS, and to correctly interpret the results."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Computer test",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2025",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2086",
+  "name": "Time Series Modelling",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Enable economic students to perform an empirical analysis of time series using the correct tools. Introduction to quantitative methods and econometrics."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Oral Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2086",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2018",
+  "name": "Introduction into the Information Society",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "1.) Learn durable economic principles of markets for information goods",
+   "2.) Skills in analyzing such markets",
+   "3.) Deepen knowledge of game theory and its applications",
+   "4.) Understand a range of important pricing strategies for sellers with market power",
+   "5.) Overview of legal and policy aspects as well as business practices"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2018",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2037",
+  "name": "Economics and Society in Contemporary Asia",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understanding economic issues in contemporary Asian society in their social, cultural and political context"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2037",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2041",
+  "name": "Consumer Behaviour",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Providing a better understanding of basic consumer buying behaviour in order to be able to describe, explain, and predict how consumers will behave under various marketing conditions and actions."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2041",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2058",
+  "name": "Auditing and Fraud Detection",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Gaining a solid understanding of the audit process with a particular focus on risk assessment, ethics and fraud detection.",
+   "Acquiring basic knowledge of the academic literature on auditing.",
+   "Obtaining problem solving skills in auditing settings and develop experience in using and interpreting data in common decision contexts.",
+   "Having academic, evidence-based knowledge and understanding of theories, methods and tools in business/economics.",
+   "Applying  knowledge and understanding to identify and solve real life business/economic problems. This includes demonstrating analytical skills and a problem-solving attitude.",
+   "Make informed judgments on theoretical and practical business/economic issues.",
+   "Find, read and understand relevant research.",
+   "Apply largely self-directed learning skills and regulate self learning processes."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2058",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2032",
+  "name": "Managing Learning and Development at Work",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "After this course, students will be able to:",
+   "Identify the importance of professional development in organizations;",
+   "Explain concepts and theories of workplace learning in relation to both individual and team learning;",
+   "Apply these concepts and theories of workplace learning to practice;",
+   "Analyse the daily practice of professional development in an organization and formulate suggestions for improvement."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2032",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2008",
+  "name": "Management of Organisations",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "To acquire theoretical understanding and knowledge of topics within management of organizations.",
+   "To increase your ability to apply concepts of management and organization.",
+   "To develop your reflective awareness with respect to process factors as well as your own assumptions and beliefs regarding management.",
+   "First, we aim to broaden your theoretical understanding and knowledge of topics related to management of organizations. This also implies that you will learn how to build a basic research model within any of the management of organizations topics. Second, besides theoretical insights, this course offers you the possibility to apply your newly gained knowledge by working on a team assignment in which you analyze a business example. For this, you will need to interview a manager. Third, you will have opportunities to reflect and practice competences that are needed when managing. You will receive constructive feedback concerning your presentation and facilitation skills. In addition, you will be reflecting your global citizenship and interpersonal competences."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2008",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2171",
+  "name": "Entrepreneurship: Theory and Practice",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students have knowledge about entrepreneurial theory and the literature about entrepreneurship and business start-ups",
+   "Students can put entrepreneurial theory in practice",
+   "Students can put together an entrepreneurial team",
+   "Students can develop approaches to evaluate market perception",
+   "Students can analyse the value creation potential of a venture idea"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2171",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2107",
+  "name": "Mathematical Statistics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understanding of statistical principles: population models and sampling processes; sampling theory in small samples and in large samples.",
+   "Understanding of main methods of statistical inference: point estimation, hypothesis testing, interval estimation.",
+   "Working knowledge of linear regression models and bootstrap methods.",
+   "Some applications of statistical models and methods to practical problem solving."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2107",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "BENC2011",
+  "name": "Data Science",
+  "ects": 5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn about the data science lifecycle.",
+   "Apply Python as a programming language to perform data analysis tasks.",
+   "Become acquainted with the data manipulation process and how to achieve this in Python.",
+   "Get introduced to basic machine learning algorithms and their applications, network science techniques for modeling, analyzing and reasoning about relationships between entities.",
+   "Understand and apply data interpretation and visualization tools."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Oral Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=BENC2011",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2039",
+  "name": "Knowledge Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students that have followed this course should be able to:",
+   "-Understand Knowledge Management (KM) concepts and tools;",
+   "-Understand KM processes (acquisition, selection, generation, internalisation, externalisation);",
+   "-Identify how KM can be used effectively within specific environments;",
+   "-Understand the facilitating role that information technology can play in knowledge management;",
+   "-Understand the challenges posed by KM implementation."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2039",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2082",
+  "name": "Thinking Strategically",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "After this course students know the basic concepts of game theory and their applications to economics."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2082",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2090",
+  "name": "Empirical Econometrics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "An insight into the proper use of econometric methods in economic and business research:",
+   "Learn how to use the basic toolkit of econometrics, including software (EViews, Stata);",
+   "Conduct a small-scale empirical research project, present it and report on it in a term paper;",
+   "Know how to interpret applied econometric studies and how to evaluate them with regard to their theoretical  and practical relevance."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2090",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2164",
+  "name": "Accounting for Managerial Decision Making",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Identifying what the costs of different business activities are",
+   "Decision making using cost-benefit guidelines. What is the most profitable way of organizing my business? What kind of information is relevant for certain decisions, and which kind is not?",
+   "Analyzing why cost-benefit estimations do not turn out to be as planned (Budgeting and variance analysis). Where did we go wrong and who is responsible for it?"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2164",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2092",
+  "name": "Development Economics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Carrying out and presenting empirical tasks.",
+   "For the marble/honour groups: skills to handle growth models."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Attendance",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2092",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2011",
+  "name": "Quantitative Methods III (IES)",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Learn advanced optimisation techniques and apply them to economic problems.",
+   "Understand the concept of integral and learn some integration techniques.",
+   "Learn how to solve some simple discrete as well as continuous dynamic systems and to analyse equilibrium points.",
+   "Learn advanced multiple regression techniques.",
+   "Apply multiple regression techniques to economic problems using statistical software."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   1
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2011",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2158",
+  "name": "Entrepreneurship and Small Business Management",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "The Entrepreneurship and Small Business Management course aims to introduce students to the world of start-ups, SMEs (small-and medium-sized enterprises) and corporate venturing. The goal of the course is to acquaint students with concepts and theories that are relevant in the process of setting up and managing an own business. Besides, we will illustrate how entrepreneurial behaviour in large companies can positively influence multiple individual and firm-level performance variables. At the same time, the course will offer the students a ‘learning-by doing' environment in which they can practice certain fundamentals of the entrepreneurial process such as value creation, opportunity recognition and creativity. Finally, this course aims to bridge theory and practice illustrating how the theories in this course are applied in their specific business context. This course however is not a step-by-step guide for starting your own business."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Presentation",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2158",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2069",
+  "name": "International Business History",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "study historical evolution in terms of human and organisational actors responding to opportunities in their environment in ways that pioneered entirely new industries and forms of business.",
+   "Writing an essay that demonstrates that the student has ideas and is able to communicate these in a persuasive way."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   2
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2069",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2191",
+  "name": "Modern Economic Crises: Causes and Solutions",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Understand the basic jargon of macroeconomics (inflation, GDP, unemployment, monetary and fiscal policy)",
+   "Understand the dynamics of different kinds of crises",
+   "Understand the goal of the central bank",
+   "Understand the tools at the disposal of central banks",
+   "Understand government debt",
+   "Understand the impact of policies on the economy",
+   "Understand the role of credit in the economy"
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   4
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Final Paper",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Assignment",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2191",
+  "capturedAt": "2026-09-11"
+ },
+ {
+  "code": "EBC2181",
+  "name": "Operations Management for Business Analytics",
+  "ects": 6.5,
+  "eqfLevel": 6,
+  "learningOutcomes": [
+   "Students are familiar with different problems that occur within operations management.",
+   "Students can recognise different problems from the field of operations management, and can select and apply an appropriate solution technique.",
+   "Students can give an appropriate interpretation to numbers that result from quantitative solution techniques and suggest appropirate actions.",
+   "Students are familiar with operations management practices in industry.",
+   "Students can give an appropriate interpretation to numbers that result from quantitative solution techniques.",
+   "Students can work in multi-cultural teams to solve operations management problems."
+  ],
+  "language": [
+   "en"
+  ],
+  "periods": [
+   5
+  ],
+  "exchangeEligible": true,
+  "assessment": [
+   {
+    "label": "Participation",
+    "weight": "notPublished"
+   },
+   {
+    "label": "Written Exam",
+    "weight": "notPublished"
+   }
+  ],
+  "workload": "notPublished",
+  "url": "https://code.unimaas.nl/Code/Display?intCalendarID=33&intBAMA=3&SearchString=EBC2181",
+  "capturedAt": "2026-09-11"
+ }
+]

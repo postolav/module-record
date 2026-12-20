@@ -1,0 +1,8 @@
+.target { width: 8em; }
+.ref { margin-top: 18px; }
+.ref summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 500; }
+
+
+.row:global(.choice) { grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; }
+.row:global(.choice) > input { align-self: start; }
+@media (max-width: 480px) { .row:global(.choice) { grid-template-columns: 24px minmax(0, 1fr); } .row:global(.choice) > a { grid-column: 2; justify-self: start; } }
