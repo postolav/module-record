@@ -30,7 +30,7 @@ async function setup(page: Page, semester: string, home = 'BUU33700') {
 async function contribute(page: Page, host: string, home: string, outcome: string) {
   await page.getByLabel('Year of your exchange').selectOption('2025-26');
   await page.getByLabel('Maastricht course you took').selectOption(host);
-  await page.getByLabel('Trinity module it replaced').selectOption(home);
+  await page.getByLabel('What it was meant to count towards').selectOption(home);
   await page.getByRole('radio', { name: outcome }).check();
   await page.getByRole('button', { name: 'Add record' }).click();
 }
@@ -62,7 +62,7 @@ test('Start to Draft, Semester 1', async ({ page }) => {
   // Step 2: every semester 1 course, in code order, because there are no records
   const available = card(page, 'Available modules');
   await expect(available.locator('[data-code]')).toHaveCount(semester1.length);
-  await expect(available.getByText(/No recommendations for your Trinity modules yet/)).toBeVisible();
+  await expect(available.getByText(/No recommendations for you yet/)).toBeVisible();
   await expect(next(page)).toBeDisabled();
   await page.getByRole('searchbox', { name: 'Search courses' }).fill('marketing');
   expect(await available.locator('[data-code]').count()).toBeLessThan(semester1.length);
@@ -149,6 +149,21 @@ test('records from Contribute rank the courses', async ({ page }) => {
   await expect(backed.locator('[data-code]')).toHaveCount(1);
   await page.getByRole('link', { name: 'Module Record' }).click();
   await expect(page.getByText('past TCD decisions').locator('..').locator('..')).toContainText('4');
+});
+
+test('a mobility-window record counts for a student with any module', async ({ page }) => {
+  await page.goto('/contribute/');
+  await contribute(page, 'EBC2064', 'mobilityWindow', 'Counted');
+  await expect(page.getByText('EBC2064 added. It now affects recommendations for every student.')).toBeVisible();
+  await expect(card(page, 'Records').getByRole('listitem')).toContainText('as part of a mobility window, 2025–26');
+  await noHorizontalScroll(page);
+
+  await setup(page, 'Semester 1', 'BUU33590');
+  const backed = page.getByRole('list', { name: 'Counted for past students' });
+  await expect(backed.locator('[data-code]')).toHaveCount(1);
+  await expect(backed.locator('[data-code="EBC2064"]')).toContainText('Counted for 1 of 1');
+  await backed.locator('[data-code="EBC2064"]').getByRole('button').first().click();
+  await expect(page.getByRole('dialog').getByText(/as part of a mobility window \(2025–26\)/)).toBeVisible();
 });
 
 test('filters narrow the list and can be reset', async ({ page }) => {

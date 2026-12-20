@@ -11,9 +11,9 @@ two-card picker.
 2. **Trinity modules** (`/setup`): semester, and the third-year modules the student would take at home
 3. **Maastricht courses** (`/shortlist`): courses ranked by past students' records, with the plan checks beside the picks
 4. **Draft** (`/draft`): the list to copy for the coordinator
-5. **Contribute** (`/contribute`): past students record which course replaced which Trinity module and whether it counted
+5. **Contribute** (`/contribute`): past students record which course replaced which Trinity module, or counted towards a mobility window, and whether it counted
 
-Records drive the ranking in `src/lib/records.ts`: only records for the student's own Trinity modules are used, pending
+Records drive the ranking in `src/lib/records.ts`: records for the student's own Trinity modules and all mobility-window records are used, pending
 ones are ignored, and "Counted for 3 of 4" shows the raw numbers. The app starts with no records. They are kept in this
 browser only (`moduleRecord.records.v1`); sharing them between students needs a server, consent and ethics approval.
 

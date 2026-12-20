@@ -152,7 +152,7 @@ export default function ShortlistPage() {
   return (
     <>
       <StepHeader step={2} fill={fill} title="Select your modules abroad">
-        Choose what to take in Maastricht instead. Courses that counted for past students in place of your Trinity modules come first.
+        Choose what to take in Maastricht instead. Courses that counted for past students, in place of your Trinity modules or in a mobility window, come first.
       </StepHeader>
 
       <div aria-live="polite" className="sr-only">{said}</div>
@@ -171,7 +171,7 @@ export default function ShortlistPage() {
           <input type="search" aria-label="Search courses" placeholder="Search by title, code or topic" value={q} onChange={(e) => setQ(e.target.value)} />
           {!anyBacked && (
             <p className={s.source}>
-              No recommendations for your Trinity modules yet, so courses are in code order. <Link href="/contribute/">Add a past result</Link>
+              No recommendations for you yet, so courses are in code order. <Link href="/contribute/">Add a past result</Link>
             </p>
           )}
           {shown === 0 ? (

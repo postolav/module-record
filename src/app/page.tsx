@@ -37,6 +37,11 @@ export default function StartPage() {
       <p>
        Pick your exchange semester, shortlist modules, check the list against  published limits, then take a draft to your coordinator. Every fact shows where it came from and when it was captured.
       </p>
+      <div className={s.note} role="note">
+        <TriangleAlert className={s.noteIcon} size={22} aria-hidden="true" />
+        <p>{START_NOTE}</p>
+      </div>
+
       <div className={s.figs}>
         <div className={s.stat}>
           <b className={s.num}>{hostCourses.length}</b>
@@ -50,10 +55,6 @@ export default function StartPage() {
           <b className={`${s.num} ${decisions === 0 ? s.zero : ''}`}>{decisions}</b>
           <span className={s.cap}><strong>past TCD decisions</strong> on record</span>
         </div>
-      </div>
-      <div className={s.note} role="note">
-        <TriangleAlert className={s.noteIcon} size={22} aria-hidden="true" />
-        <p>{START_NOTE}</p>
       </div>
 
       <Accordion title="What would make a plan trustworthy?">
