@@ -20,7 +20,10 @@ export function Shell({ children }: { children: ReactNode }) {
       <footer className={s.footer}>
         <div className={s.inner}>
           <p className="small mute">{DISCLAIMER}</p>
-          <StartOver />
+          <div className={s.links}>
+            <Link href="/privacy/" className="small">Privacy Policy</Link>
+            <StartOver />
+          </div>
         </div>
       </footer>
     </div>

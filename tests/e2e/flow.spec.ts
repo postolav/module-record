@@ -1,10 +1,14 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
+import { Mock, signIn } from './mock';
 
 const courses: { code: string; periods: number[] }[] = JSON.parse(readFileSync('src/data/generated/host_courses.json', 'utf8'));
 const semester1 = courses.filter((c) => c.periods.some((p) => p === 1 || p === 2));
 
+let db: Mock;
 test.beforeEach(async ({ page }) => {
+  db = new Mock();
+  await db.install(page);
   // 20 December 2026, local time. Fixed so the date is repeatable.
   await page.clock.setFixedTime(new Date(2026, 11, 20, 10, 0, 0));
 });
@@ -117,18 +121,24 @@ test('Start to Draft, Semester 1', async ({ page }) => {
 });
 
 test('records from Contribute rank the courses', async ({ page }) => {
-  await page.goto('/');
-  await page.getByRole('link', { name: 'Contribute' }).click();
+  db.seed('EBC2064', 'BUU33700', 'counted');
+  db.seed('EBC2064', 'BUU33700', 'notCounted');
+  db.seed('EBC2054', 'BUU33590', 'counted'); // replaces a module this student does not pick
+  db.seed('EBC2063', 'BUU33700', 'pending');
+  await signIn(page);
   await expect(page.getByText('No records yet. The first one you add will appear here.')).toBeVisible();
   await page.getByRole('button', { name: 'Add record' }).click();
-  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(0);
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(0);
+  await expect(page.getByText('By adding this record you agree')).toBeVisible();
 
-  for (const outcome of ['Counted', 'Counted', 'Did not count']) await contribute(page, 'EBC2064', 'BUU33700', outcome);
+  await contribute(page, 'EBC2064', 'BUU33700', 'Counted');
   await expect(page.getByText('EBC2064 added. In place of BUU33700, it now shows "Counted for 2 of 3".')).toBeVisible();
   await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
-  await contribute(page, 'EBC2054', 'BUU33590', 'Counted'); // replaces a module this student does not pick
-  await contribute(page, 'EBC2063', 'BUU33700', 'Still waiting');
-  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(6);
+  // Only the person's own records are listed, not the four others
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(2);
+  await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
+  await expect(page.getByText('You already added a result for EBC2063.')).toBeVisible();
+  await expect(page.getByLabel('Maastricht course you took')).toHaveValue('EBC2063');
   await noHorizontalScroll(page);
 
   await setup(page, 'Semester 1');
@@ -142,9 +152,10 @@ test('records from Contribute rank the courses', async ({ page }) => {
   await page.getByRole('button', { name: 'Close' }).click();
   await noHorizontalScroll(page);
 
-  // Removing records takes the recommendation away again; the Start screen counts what is left
+  // Removing a record takes the recommendation away again; the Start screen counts what is left
   await page.getByRole('link', { name: 'Contribute' }).click();
-  for (let i = 0; i < 2; i++) await page.getByRole('button', { name: 'Remove the EBC2063 record' }).first().click();
+  await page.getByRole('button', { name: 'Remove the EBC2063 record' }).click();
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(1);
   await page.getByRole('link', { name: 'See the recommendations' }).click();
   await expect(backed.locator('[data-code]')).toHaveCount(1);
   await page.getByRole('link', { name: 'Module Record' }).click();
@@ -152,10 +163,10 @@ test('records from Contribute rank the courses', async ({ page }) => {
 });
 
 test('a mobility-window record counts for a student with any module', async ({ page }) => {
-  await page.goto('/contribute/');
+  await signIn(page);
   await contribute(page, 'EBC2064', 'mobilityWindow', 'Counted');
   await expect(page.getByText('EBC2064 added. It now affects recommendations for every student.')).toBeVisible();
-  await expect(card(page, 'Records').getByRole('listitem')).toContainText('as part of a mobility window, 2025–26');
+  await expect(card(page, 'Your records').getByRole('listitem')).toContainText('as part of a mobility window, 2025–26');
   await noHorizontalScroll(page);
 
   await setup(page, 'Semester 1', 'BUU33590');
@@ -212,8 +223,9 @@ test('keyboard: adding a module moves focus to the next row', async ({ page }) =
 test('direct visits are guided back, and Start over clears the plan but not the records', async ({ page }) => {
   await page.goto('/draft/');
   await expect(page).toHaveURL(/\/setup\/?$/);
-  await page.goto('/contribute/');
+  await signIn(page);
   await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
+  await expect(page.getByText('EBC2063 added.')).toBeVisible();
   await setup(page, 'Full year');
   await page.getByRole('button', { name: 'Start over' }).click();
   await page.getByRole('dialog').getByRole('button', { name: 'Cancel' }).click();
@@ -225,18 +237,18 @@ test('direct visits are guided back, and Start over clears the plan but not the 
   await expect(page).toHaveURL(/\/setup\/?$/);
   await expect(page.getByLabel('Semester abroad')).toHaveValue('');
   await page.goto('/contribute/');
-  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(1);
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(1);
 });
 
 test('corrupt saved data is ignored', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('moduleRecord.plan.v1', '{"version":1,"oops":');
-    localStorage.setItem('moduleRecord.records.v1', '{"version":1,"oops":');
+    localStorage.setItem('moduleRecord.session', '{"oops":');
   });
   await page.goto('/setup/');
   await expect(page.getByRole('heading', { name: 'Select your home modules' })).toBeVisible();
   await page.goto('/contribute/');
-  await expect(page.getByText('No records yet. The first one you add will appear here.')).toBeVisible();
+  await expect(card(page, 'Your records').getByRole('button', { name: 'Sign in' })).toBeVisible();
 });
 
 test('the trust accordion opens and closes', async ({ page }) => {
@@ -246,8 +258,102 @@ test('the trust accordion opens and closes', async ({ page }) => {
   await expect(list).toBeHidden();
   await summary.click();
   await expect(list).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'What TCD has accepted before in this app' })).toBeVisible();
   await page.waitForTimeout(400);
   expect(await list.evaluate((el) => el.closest('details')?.open)).toBe(true);
   await summary.click();
   await expect(list).toBeHidden();
+});
+
+test('Add record asks a signed-out person to sign in, and keeps the entry', async ({ page, context }) => {
+  await page.goto('/contribute/');
+  // An unfinished form is completed first, before any sign-in
+  await page.getByRole('button', { name: 'Add record' }).click();
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await contribute(page, 'EBC2064', 'BUU33700', 'Counted');
+  const dialog = page.getByRole('dialog', { name: 'Sign in to add your results' });
+  await expect(dialog).toBeVisible();
+  expect(db.rows).toHaveLength(0);
+  await noHorizontalScroll(page);
+
+  const send = dialog.getByRole('button', { name: 'Email me a sign-in link' });
+  const email = dialog.getByLabel('Your tcd.ie email');
+  await email.fill('ada@tcd.ie');
+  await send.click();
+  expect(db.emails).toHaveLength(0); // the box is not ticked
+  await dialog.getByRole('checkbox', { name: /storing my email address/ }).check();
+  await email.fill('ada@gmail.com');
+  await send.click();
+  await expect(dialog.getByText('Use your tcd.ie address.')).toBeVisible();
+  expect(db.emails).toHaveLength(0);
+  await email.fill('Ada@tcd.ie');
+  await send.click();
+  await expect(page.getByRole('dialog', { name: 'Check your email' })).toBeVisible();
+  expect(db.emails[0]).toMatchObject({ email: 'ada@tcd.ie', data: { policy_version: '2026-12-20' } });
+
+  // The link opens a second tab, where the entry is waiting. The first tab signs in too.
+  const tab = await context.newPage();
+  await tab.clock.setFixedTime(new Date(2026, 11, 20, 10, 0, 0));
+  await db.install(tab);
+  await signIn(tab);
+  await expect(tab.getByText('You are signed in. Check your entry')).toBeVisible();
+  await expect(tab.getByLabel('Maastricht course you took')).toHaveValue('EBC2064');
+  await expect(page.getByRole('dialog')).toBeHidden();
+  await expect(page.getByText('Signed in as ada@tcd.ie')).toBeVisible();
+  await tab.getByRole('button', { name: 'Add record' }).click();
+  await expect(tab.getByText('EBC2064 added.')).toBeVisible();
+
+  // Still signed in later, with no modal and an empty form
+  await tab.reload();
+  await expect(tab.getByLabel('Maastricht course you took')).toHaveValue('');
+  await contribute(tab, 'EBC2063', 'BUU33700', 'Counted');
+  await expect(tab.getByText('EBC2063 added.')).toBeVisible();
+  await expect(tab.getByRole('dialog')).toBeHidden();
+});
+
+test('an expired or missing link says what to do', async ({ page }) => {
+  await page.goto('/signin/?token_hash=old');
+  await expect(page).toHaveURL(/\/signin\/$/); // the code is out of the address bar
+  await page.getByRole('button', { name: 'Finish signing in' }).click();
+  await expect(page.getByText('This link has expired or was already used.')).toBeVisible();
+  await page.getByRole('link', { name: 'Ask for a new link' }).click();
+  await expect(card(page, 'Your records').getByRole('button', { name: 'Sign in' })).toBeVisible();
+  await page.goto('/signin/');
+  await expect(page.getByText('This page needs a sign-in link.')).toBeVisible();
+});
+
+test('planning works while the database is unreachable, and a failed add keeps the form', async ({ page }) => {
+  await signIn(page);
+  db.offline = true;
+  await contribute(page, 'EBC2064', 'BUU33700', 'Counted');
+  await expect(page.getByText('Could not save the record.')).toBeVisible({ timeout: 15_000 });
+  await expect(page.getByLabel('Maastricht course you took')).toHaveValue('EBC2064');
+  await setup(page, 'Semester 1');
+  await expect(page.getByText('Past results could not be loaded, so courses are in code order.')).toBeVisible({ timeout: 15_000 });
+  await add(page, 'EBC2063');
+  await expect(next(page)).toBeEnabled();
+});
+
+test('signing out and deleting the account', async ({ page }) => {
+  db.seed('EBC2054', 'BUU33700', 'counted');
+  await signIn(page);
+  await contribute(page, 'EBC2064', 'BUU33700', 'Counted');
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(1);
+  await page.reload();
+  await expect(card(page, 'Your records').getByRole('listitem')).toHaveCount(1);
+  await page.getByRole('button', { name: 'Sign out' }).click();
+  await expect(card(page, 'Your records').getByRole('button', { name: 'Sign in' })).toBeVisible();
+  await signIn(page);
+  await page.getByRole('button', { name: 'Delete my account and records' }).click();
+  await page.getByRole('button', { name: 'Yes, delete everything' }).click();
+  await expect(card(page, 'Your records').getByRole('button', { name: 'Sign in' })).toBeVisible();
+  expect(db.rows.map((r) => r.host_code)).toEqual(['EBC2054']);
+});
+
+test('the Privacy Policy is linked in the footer', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('contentinfo').getByRole('link', { name: 'Privacy Policy' }).click();
+  await expect(page.getByRole('heading', { name: 'Privacy Policy' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'postolav@tcd.ie' }).first()).toBeVisible();
+  await noHorizontalScroll(page);
 });

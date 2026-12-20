@@ -52,7 +52,7 @@ ul, ol { padding-left: 1.2em; }
 .btn.icon { padding: 0; width: 44px; flex: none; }
 .btn.small { min-height: 36px; padding: 6px 12px; font-size: 14px; }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-input[type='text'], input[type='search'], input[type='number'], select, textarea {
+input[type='text'], input[type='search'], input[type='number'], input[type='email'], select, textarea {
   font: 16px var(--sans); min-height: 44px; padding: 8px 12px; border: 1px solid var(--mute); border-radius: 6px;
   background: var(--bg); color: var(--ink);
 }

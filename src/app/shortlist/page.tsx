@@ -65,7 +65,7 @@ function Meta({ course, support }: { course: HostCourse; support?: Support }) {
 export default function ShortlistPage() {
   const { ready, allowed, progress } = useGuard(2);
   const { plan, dispatch } = usePlan();
-  const { records } = useRecords();
+  const { records, status: recordsStatus } = useRecords();
   const [q, setQ] = useState('');
   const [filters, setFilters] = useState(NO_FILTERS);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -169,7 +169,10 @@ export default function ShortlistPage() {
           }
         >
           <input type="search" aria-label="Search courses" placeholder="Search by title, code or topic" value={q} onChange={(e) => setQ(e.target.value)} />
-          {!anyBacked && (
+          {recordsStatus === 'failed' && (
+            <p className={s.source} role="status">Past results could not be loaded, so courses are in code order. You can still plan.</p>
+          )}
+          {recordsStatus === 'ready' && !anyBacked && (
             <p className={s.source}>
               No recommendations for you yet, so courses are in code order. <Link href="/contribute/">Add a past result</Link>
             </p>
@@ -241,7 +244,7 @@ export default function ShortlistPage() {
 
       <StepFooter backHref="/setup/" nextHref="/draft/" blockedReason={blocked} />
 
-      <ModuleSheet module={open} records={records} picked={open !== null && picked.has(open.code)} onToggle={toggle} onClose={() => setOpen(null)} />
+      <ModuleSheet module={open} records={records} recordsFailed={recordsStatus === 'failed'} picked={open !== null && picked.has(open.code)} onToggle={toggle} onClose={() => setOpen(null)} />
       <Sheet
         open={filtersOpen}
         narrow

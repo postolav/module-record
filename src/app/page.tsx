@@ -13,7 +13,7 @@ import s from './start.module.css';
 const STATUS = {
   public: 'public',
   publicDated: 'public, dated',
-  missing: 'missing',
+  inApp: 'in this app',
   atTcd: 'at TCD',
 } as const;
 
@@ -23,12 +23,13 @@ function datasetDates(d: 'host' | 'tcd' | 'both' | null): string[] {
     ? `Trinity module outlines captured ${formatDate(latestDate(tcdDates))}`
     : `Trinity module outlines captured ${formatDate(earliestDate(tcdDates))} to ${formatDate(latestDate(tcdDates))}`;
   const host = `SBE Exchange Bachelor Courses list captured ${formatDate(hostCapturedAt)}`;
-  return d === 'host' ? [host] : d === 'tcd' ? [tcd] : d === 'both' ? [host, tcd] : [];
+  // The host-only card names the list in its own text, so it shows no date line.
+  return d === 'both' ? [host, tcd] : d === 'tcd' ? [tcd] : [];
 }
 
 export default function StartPage() {
   const { plan, dispatch } = usePlan();
-  const { records } = useRecords();
+  const { records, status } = useRecords();
   const decisions = layers.decisionsRecorded + records.filter((r) => r.outcome !== 'pending').length;
   return (
     <div className={s.page}>
@@ -52,7 +53,7 @@ export default function StartPage() {
           <span className={s.cap}><strong>Trinity modules</strong> in the dataset</span>
         </div>
         <div className={s.stat}>
-          <b className={`${s.num} ${decisions === 0 ? s.zero : ''}`}>{decisions}</b>
+          <b className={`${s.num} ${decisions === 0 ? s.zero : ''}`}>{status === 'ready' ? decisions : '–'}</b>
           <span className={s.cap}><strong>past TCD decisions</strong> on record</span>
         </div>
       </div>
@@ -60,7 +61,7 @@ export default function StartPage() {
       <Accordion title="What would make a plan trustworthy?">
       <ol className={s.layers}>
         {layers.layers.map((l) => (
-          <li key={l.n} className={`${s.layer} ${l.status === 'missing' ? s.gap : ''}`}>
+          <li key={l.n} className={`${s.layer} ${l.status === 'inApp' ? s.gap : ''}`}>
             <span className={s.k} aria-hidden="true">{l.n}</span>
             <div>
               <h3>
@@ -70,7 +71,7 @@ export default function StartPage() {
               {datasetDates(l.dataset).map((t) => (
                 <p key={t} className="small mute">{t}</p>
               ))}
-              {l.status === 'missing' && (
+              {l.status === 'inApp' && status === 'ready' && (
                 <p className="small mute">{decisions} {decisions === 1 ? 'decision' : 'decisions'} recorded so far.</p>
               )}
             </div>

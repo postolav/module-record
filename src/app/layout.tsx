@@ -3,6 +3,7 @@ import '@fontsource-variable/inter';
 import './globals.css';
 import { PlanProvider } from '../state/PlanProvider';
 import { RecordsProvider } from '../state/RecordsProvider';
+import { SessionProvider } from '../state/SessionProvider';
 import { Shell } from '../components/Shell';
 
 export const metadata: Metadata = {
@@ -16,9 +17,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <PlanProvider>
-          <RecordsProvider>
-            <Shell>{children}</Shell>
-          </RecordsProvider>
+          <SessionProvider>
+            <RecordsProvider>
+              <Shell>{children}</Shell>
+            </RecordsProvider>
+          </SessionProvider>
         </PlanProvider>
       </body>
     </html>

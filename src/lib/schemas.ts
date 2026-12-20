@@ -93,7 +93,7 @@ export const layersSchema = z.object({
       z.object({
         n: z.number().int(),
         title: z.string(),
-        status: z.enum(['public', 'publicDated', 'missing', 'atTcd']),
+        status: z.enum(['public', 'publicDated', 'inApp', 'atTcd']),
         dataset: z.enum(['host', 'tcd', 'both']).nullable(),
         body: z.string(),
       }),

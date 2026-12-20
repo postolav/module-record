@@ -6,7 +6,7 @@
       "title": "What each course covers",
       "status": "public",
       "dataset": "both",
-      "body": "Course catalogues from both universities: credits, periods, learning outcomes. Maastricht does not publish workload or assessment weights."
+      "body": "Course catalogues from both universities: credits, periods, learning outcomes."
     },
     {
       "n": 2,
@@ -18,7 +18,7 @@
     {
       "n": 3,
       "title": "What TCD has accepted before",
-      "status": "missing",
+      "status": "inApp",
       "dataset": null,
       "body": "Draft and final Learning Agreements, and what counted, from returned students. Empty until past students add what counted for them."
     },
