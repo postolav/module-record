@@ -1,0 +1,8 @@
+.accordion { margin: 0 0 28px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; list-style: none; min-height: 56px; font: 600 22px/1.2 var(--sans); }
+.summary::-webkit-details-marker { display: none; }
+.summary:hover { color: var(--teal); }
+.chevron { flex: none; transition: transform 0.28s cubic-bezier(0.2, 0, 0, 1); }
+.root[data-expanded] .chevron { transform: rotate(180deg); }
+.panel { --duration: 280; overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .panel { --duration: 0; } }

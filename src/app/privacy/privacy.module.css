@@ -1,0 +1,5 @@
+.page { max-width: 720px; margin: 0 auto; }
+.page h1 { font-size: clamp(26px, 3.4vw, 34px); }
+.page h2 { margin-top: 32px; font-size: 22px; }
+.page h3 { margin-top: 16px; }
+.page li { margin-bottom: 6px; }

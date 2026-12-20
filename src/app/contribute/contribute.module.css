@@ -1,0 +1,23 @@
+.form { display: grid; gap: 16px; overflow-y: auto; margin: -4px; padding: 4px; }
+.form select { width: 100%; }
+.form fieldset { margin: 0; }
+.form legend { margin-bottom: 4px; font: 14px/1.5 var(--sans); color: var(--mute); }
+.options { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.options label { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
+.options input { width: 18px; height: 18px; accent-color: var(--teal); }
+.status { margin: 0; min-height: 1.5em; font-size: 14px; color: var(--mute); }
+.record { display: flex; align-items: center; gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.record:last-child { border-bottom: 0; }
+.record > div { flex: 1; }
+.record p { margin: 6px 0 0; font-size: 14px; color: var(--mute); }
+.notice { margin: 0; max-width: none; padding: 10px 12px; border-radius: 8px; background: var(--tint); font-size: 14px; }
+.text, .small { margin: 0; max-width: none; }
+.small { font-size: 14px; color: var(--mute); }
+.error { margin: 0; max-width: none; font-size: 14px; color: var(--err); }
+.error:empty { display: none; }
+.consent { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: start; font-size: 14px; cursor: pointer; }
+.consent input { width: 20px; height: 20px; margin: 0; accent-color: var(--teal); }
+.account { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 20px; }
+.account > p:first-child { margin-right: auto; overflow-wrap: anywhere; }
+.account .error { flex: 1 1 100%; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
