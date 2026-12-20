@@ -190,7 +190,7 @@
     // The public URL that Auth serves on. Defaults to the API external URL with `/auth/v1` appended.
     // "external_url": "",
     // A list of *exact* URLs that auth providers are permitted to redirect to post authentication.
-    "additional_redirect_urls": ["http://localhost:3000/signin/", "http://localhost:4173/signin/"],
+    "additional_redirect_urls": [],
     // How long tokens are valid for, in seconds. Defaults to 3600 (1 hour), maximum 604,800 (1 week).
     "jwt_expiry": 3600,
     // JWT issuer URL. If not set, defaults to auth.external_url.
@@ -258,8 +258,8 @@
       // addresses. If disabled, only the new email is required to confirm.
       // First sign-in sends "confirmation", later ones "magic_link". Both use the same text.
       "template": {
-        "confirmation": { "subject": "Sign in to Module Record", "content_path": "./supabase/templates/sign_in.html" },
-        "magic_link": { "subject": "Sign in to Module Record", "content_path": "./supabase/templates/sign_in.html" }
+        "confirmation": { "subject": "{{ .Token }} is your Module Record code", "content_path": "./supabase/templates/sign_in_code.html" },
+        "magic_link": { "subject": "{{ .Token }} is your Module Record code", "content_path": "./supabase/templates/sign_in_code.html" }
       },
       "double_confirm_changes": true,
       // If enabled, users need to confirm their email address before signing in.

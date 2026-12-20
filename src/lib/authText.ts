@@ -10,7 +10,8 @@ interface Failure {
 export function signInError(e: Failure): string {
   if (e.message.includes('only_tcd_emails')) return 'Use your tcd.ie address. Other addresses cannot sign in.';
   if (e.status === 429) return 'Too many sign-in emails were asked for. Wait a few minutes, then try again.';
-  if (e.code === 'otp_expired' || e.status === 403) return 'This link has expired or was already used. Ask for a new one.';
+  if (e.code === 'otp_expired') return 'That code is wrong or no longer works. Use the newest email, or send a new code.';
+  if (e.status) return `Sign-in was refused (${e.code ?? e.status}). Try again in a few minutes.`;
   return 'Could not reach the sign-in service. Check your connection and try again.';
 }
 

@@ -35,7 +35,8 @@ export class Mock {
         return reply(200, {});
       }
       if (url.pathname === '/auth/v1/verify') {
-        if (req.postDataJSON().token_hash !== 'good') return reply(403, { code: 403, error_code: 'otp_expired', msg: 'Email link is invalid or has expired' });
+        const b = req.postDataJSON();
+        if (b.email !== 'ada@tcd.ie' || b.token !== '123456') return reply(403, { code: 403, error_code: 'otp_expired', msg: 'Token has expired or is invalid' });
         return reply(200, session());
       }
       if (url.pathname === '/auth/v1/logout') return reply(204);
@@ -72,7 +73,13 @@ function session() {
 }
 
 export async function signIn(page: Page) {
-  await page.goto('/signin/?token_hash=good');
-  await page.getByRole('button', { name: 'Finish signing in' }).click();
+  await page.goto('/contribute/');
+  await page.getByRole('button', { name: 'Sign in' }).click();
+  const dialog = page.getByRole('dialog');
+  await dialog.getByLabel('Your tcd.ie email').fill('ada@tcd.ie');
+  await dialog.getByRole('checkbox').check();
+  await dialog.getByRole('button', { name: 'Email me a code' }).click();
+  await dialog.getByLabel('Code from the email').fill('123456');
+  await dialog.getByRole('button', { name: 'Sign in' }).click();
   await page.getByText('Signed in as ada@tcd.ie').waitFor();
 }

@@ -14,15 +14,16 @@ export const sql = (q: string) =>
 
 export const newEmail = (domain = 'tcd.ie') => `t${Date.now()}${Math.random().toString(36).slice(2, 8)}@${domain}`;
 
-/** The sign-in link in the newest email to this address. */
-export async function linkFor(email: string): Promise<string> {
+/** The sign-in code in the newest email to this address. */
+export async function codeFor(email: string): Promise<string> {
   for (let i = 0; i < 40; i++) {
     const found = (await (await fetch(`${MAIL}/search?query=${encodeURIComponent(`to:"${email}"`)}`)).json()) as { messages: { ID: string }[] };
     const id = found.messages[0]?.ID;
     if (id) {
-      const { HTML } = (await (await fetch(`${MAIL}/message/${id}`)).json()) as { HTML: string };
-      const href = /href="([^"]+)"/.exec(HTML)?.[1];
-      if (href) return href.replace(/&amp;/g, '&');
+      const { HTML, Subject } = (await (await fetch(`${MAIL}/message/${id}`)).json()) as { HTML: string; Subject: string };
+      if (/href=/.test(HTML)) throw new Error('the email must not contain a link');
+      const code = />(\d{6,10})</.exec(HTML)?.[1];
+      if (code && Subject === `${code} is your Module Record code`) return code;
     }
     await new Promise((r) => setTimeout(r, 150));
   }
@@ -31,10 +32,10 @@ export async function linkFor(email: string): Promise<string> {
 
 export async function signedIn(email = newEmail()) {
   const c = client();
-  const sent = await c.auth.signInWithOtp({ email, options: { emailRedirectTo: 'http://localhost:4173/signin/' } });
+  const sent = await c.auth.signInWithOtp({ email });
   if (sent.error) throw sent.error;
-  const link = new URL(await linkFor(email));
-  const { data, error } = await c.auth.verifyOtp({ token_hash: link.searchParams.get('token_hash') ?? '', type: 'email' });
+  const code = await codeFor(email);
+  const { data, error } = await c.auth.verifyOtp({ email, token: code, type: 'email' });
   if (error || !data.user) throw error ?? new Error('no user');
-  return { c, id: data.user.id, email, link };
+  return { c, id: data.user.id, email, code };
 }

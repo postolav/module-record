@@ -21,9 +21,9 @@ describe('signing up', () => {
       expect(error?.message, email).toContain('only_tcd_emails');
     }
   });
-  it('sends a link to the sign-in page that works once', async () => {
-    expect(ann.link.origin + ann.link.pathname).toBe('http://localhost:4173/signin/');
-    const { error } = await client().auth.verifyOtp({ token_hash: ann.link.searchParams.get('token_hash') ?? '', type: 'email' });
+  it('emails a 6-digit code, and no link, that works once', async () => {
+    expect(ann.code).toMatch(/^\d{6}$/);
+    const { error } = await client().auth.verifyOtp({ email: ann.email, token: ann.code, type: 'email' });
     expect(error?.code).toBe('otp_expired');
   });
 });

@@ -5,8 +5,8 @@ const KEY = 'moduleRecord.contribution';
 const entrySchema = recordSchema.omit({ id: true });
 
 /**
- * The filled-in form, kept while its owner signs in. The emailed link opens a new tab,
- * so the form has to survive outside the page it was typed into.
+ * The filled-in form, kept while its owner signs in. Phones often reload
+ * the page after a visit to the mail app, so the entry has to survive that.
  */
 export function readDraft(): Entry | null {
   try {

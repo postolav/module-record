@@ -265,7 +265,7 @@ test('the trust accordion opens and closes', async ({ page }) => {
   await expect(list).toBeHidden();
 });
 
-test('Add record asks a signed-out person to sign in, and keeps the entry', async ({ page, context }) => {
+test('Add record asks a signed-out person to sign in, and keeps the entry', async ({ page }) => {
   await page.goto('/contribute/');
   // An unfinished form is completed first, before any sign-in
   await page.getByRole('button', { name: 'Add record' }).click();
@@ -276,7 +276,7 @@ test('Add record asks a signed-out person to sign in, and keeps the entry', asyn
   expect(db.rows).toHaveLength(0);
   await noHorizontalScroll(page);
 
-  const send = dialog.getByRole('button', { name: 'Email me a sign-in link' });
+  const send = dialog.getByRole('button', { name: 'Email me a code' });
   const email = dialog.getByLabel('Your tcd.ie email');
   await email.fill('ada@tcd.ie');
   await send.click();
@@ -288,38 +288,45 @@ test('Add record asks a signed-out person to sign in, and keeps the entry', asyn
   expect(db.emails).toHaveLength(0);
   await email.fill('Ada@tcd.ie');
   await send.click();
-  await expect(page.getByRole('dialog', { name: 'Check your email' })).toBeVisible();
+  const codeStep = page.getByRole('dialog', { name: 'Enter your code' });
+  await expect(codeStep).toBeVisible();
   expect(db.emails[0]).toMatchObject({ email: 'ada@tcd.ie', data: { policy_version: '2026-12-20' } });
 
-  // The link opens a second tab, where the entry is waiting. The first tab signs in too.
-  const tab = await context.newPage();
-  await tab.clock.setFixedTime(new Date(2026, 11, 20, 10, 0, 0));
-  await db.install(tab);
-  await signIn(tab);
-  await expect(tab.getByText('You are signed in. Check your entry')).toBeVisible();
-  await expect(tab.getByLabel('Maastricht course you took')).toHaveValue('EBC2064');
+  // A wrong code says so, and a new one can be sent
+  const code = codeStep.getByLabel('Code from the email');
+  await code.fill('999 999');
+  await expect(code).toHaveValue('999999');
+  await codeStep.getByRole('button', { name: 'Sign in' }).click();
+  await expect(codeStep.getByText('That code is wrong or no longer works.')).toBeVisible();
+  await codeStep.getByRole('button', { name: 'Send a new code' }).click();
+  await expect(codeStep.getByText('New code sent.')).toBeVisible();
+  expect(db.emails).toHaveLength(2);
+  await noHorizontalScroll(page);
+
+  // A phone reloads the page while the person is in their mail app: the entry and the code still work
+  await page.reload();
+  await expect(page.getByLabel('Maastricht course you took')).toHaveValue('EBC2064');
+  await page.getByRole('button', { name: 'Add record' }).click();
+  await dialog.getByRole('button', { name: 'I already have a code' }).click();
+  await expect(dialog.getByText('Enter your tcd.ie email first.')).toBeVisible();
+  await email.fill('ada@tcd.ie');
+  await dialog.getByRole('button', { name: 'I already have a code' }).click();
+  await code.fill('123456');
+  await codeStep.getByRole('button', { name: 'Sign in' }).click();
   await expect(page.getByRole('dialog')).toBeHidden();
-  await expect(page.getByText('Signed in as ada@tcd.ie')).toBeVisible();
-  await tab.getByRole('button', { name: 'Add record' }).click();
-  await expect(tab.getByText('EBC2064 added.')).toBeVisible();
+  expect(db.emails).toHaveLength(2);
+
+  await expect(page.getByText('You are signed in. Check your entry')).toBeVisible();
+  await page.getByRole('button', { name: 'Add record' }).click();
+  await expect(page.getByText('EBC2064 added.')).toBeVisible();
 
   // Still signed in later, with no modal and an empty form
-  await tab.reload();
-  await expect(tab.getByLabel('Maastricht course you took')).toHaveValue('');
-  await contribute(tab, 'EBC2063', 'BUU33700', 'Counted');
-  await expect(tab.getByText('EBC2063 added.')).toBeVisible();
-  await expect(tab.getByRole('dialog')).toBeHidden();
-});
-
-test('an expired or missing link says what to do', async ({ page }) => {
-  await page.goto('/signin/?token_hash=old');
-  await expect(page).toHaveURL(/\/signin\/$/); // the code is out of the address bar
-  await page.getByRole('button', { name: 'Finish signing in' }).click();
-  await expect(page.getByText('This link has expired or was already used.')).toBeVisible();
-  await page.getByRole('link', { name: 'Ask for a new link' }).click();
-  await expect(card(page, 'Your records').getByRole('button', { name: 'Sign in' })).toBeVisible();
-  await page.goto('/signin/');
-  await expect(page.getByText('This page needs a sign-in link.')).toBeVisible();
+  await page.reload();
+  await expect(page.getByText('Signed in as ada@tcd.ie')).toBeVisible();
+  await expect(page.getByLabel('Maastricht course you took')).toHaveValue('');
+  await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
+  await expect(page.getByText('EBC2063 added.')).toBeVisible();
+  await expect(page.getByRole('dialog')).toBeHidden();
 });
 
 test('planning works while the database is unreachable, and a failed add keeps the form', async ({ page }) => {

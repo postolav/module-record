@@ -20,4 +20,5 @@
 .account { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 20px; }
 .account > p:first-child { margin-right: auto; overflow-wrap: anywhere; }
 .account .error { flex: 1 1 100%; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.form input.code { font-size: 24px; letter-spacing: 0.25em; font-variant-numeric: tabular-nums; }

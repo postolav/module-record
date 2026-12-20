@@ -13,8 +13,8 @@ interface Ctx {
   status: 'loading' | 'off' | 'out' | 'in';
   userId: string | null;
   email: string | null;
-  requestLink: (email: string) => Result;
-  finish: (tokenHash: string) => Result;
+  requestCode: (email: string) => Result;
+  confirmCode: (email: string, code: string) => Result;
   signOut: () => Promise<void>;
   deleteAccount: () => Result;
 }
@@ -22,7 +22,7 @@ interface Ctx {
 const SessionContext = createContext<Ctx | null>(null);
 const OFF = 'Sign-in is not available on this copy of the site.';
 
-/** Sign-in by emailed link. Only Contribute needs it: planning works without an account. */
+/** Sign-in by emailed code. Only Contribute needs it: planning works without an account. */
 export function SessionProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<{ id: string; email: string } | null>(null);
   const [status, setStatus] = useState<Ctx['status']>('loading');
@@ -41,12 +41,11 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     return () => data.subscription.unsubscribe();
   }, []);
 
-  async function requestLink(email: string): Result {
+  async function requestCode(email: string): Result {
     if (!supabase) return OFF;
     const { error } = await supabase.auth.signInWithOtp({
       email: email.trim().toLowerCase(),
       options: {
-        emailRedirectTo: `${window.location.origin}/signin/`,
         // Saved with the account when it is created: which policy they agreed to, and when.
         data: { policy_version: POLICY_VERSION, consented_at: new Date().toISOString() },
       },
@@ -54,9 +53,9 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     return error ? signInError(error) : null;
   }
 
-  async function finish(tokenHash: string): Result {
+  async function confirmCode(email: string, code: string): Result {
     if (!supabase) return OFF;
-    const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: 'email' });
+    const { error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: code, type: 'email' });
     return error ? signInError(error) : null;
   }
 
@@ -74,7 +73,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   }
 
   return (
-    <SessionContext.Provider value={{ status, userId: user?.id ?? null, email: user?.email ?? null, requestLink, finish, signOut, deleteAccount }}>
+    <SessionContext.Provider value={{ status, userId: user?.id ?? null, email: user?.email ?? null, requestCode, confirmCode, signOut, deleteAccount }}>
       {children}
     </SessionContext.Provider>
   );

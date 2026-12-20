@@ -1,22 +1,19 @@
 import { expect, test } from '@playwright/test';
-import { linkFor, newEmail, sql } from '../db/local';
+import { codeFor, newEmail, sql } from '../db/local';
 
 test('a record added by one person is seen by another, then removed', async ({ page, browser }) => {
   const email = newEmail();
-  await page.goto('/contribute/');
-  await page.getByRole('button', { name: 'Sign in' }).click();
-  await page.getByLabel('Your tcd.ie email').fill(email);
-  await page.getByRole('checkbox').check();
-  await page.getByRole('button', { name: 'Email me a sign-in link' }).click();
-  await expect(page.getByRole('heading', { name: 'Check your email' })).toBeVisible();
-  expect(sql(`select raw_user_meta_data->>'policy_version' from auth.users where email = '${email}'`)).toBe('2026-12-20');
-
-  // A mail filter opening the link must not use it up. The person then opens it in another browser.
-  const link = await linkFor(email);
-  await fetch(link);
   const other = await (await browser.newContext()).newPage();
-  await other.goto(link);
-  await other.getByRole('button', { name: 'Finish signing in' }).click();
+  await other.goto('/contribute/');
+  await other.getByRole('button', { name: 'Sign in' }).click();
+  const dialog = other.getByRole('dialog');
+  await dialog.getByLabel('Your tcd.ie email').fill(email);
+  await dialog.getByRole('checkbox').check();
+  await dialog.getByRole('button', { name: 'Email me a code' }).click();
+  await dialog.getByLabel('Code from the email').waitFor();
+  expect(sql(`select raw_user_meta_data->>'policy_version' from auth.users where email = '${email}'`)).toBe('2026-12-20');
+  await dialog.getByLabel('Code from the email').fill(await codeFor(email));
+  await dialog.getByRole('button', { name: 'Sign in' }).click();
   await expect(other.getByText(`Signed in as ${email}`)).toBeVisible();
   await other.getByLabel('Year of your exchange').selectOption('2025-26');
   await other.getByLabel('Maastricht course you took').selectOption('EBC2064');
@@ -25,7 +22,7 @@ test('a record added by one person is seen by another, then removed', async ({ p
   await other.getByRole('button', { name: 'Add record' }).click();
   await expect(other.getByText('EBC2064 added.')).toBeVisible();
 
-  // The first browser never signed in, and sees it.
+  // Another browser that never signed in sees it.
   await page.goto('/setup/');
   await page.getByLabel('Semester abroad').selectOption({ label: 'Semester 1' });
   await page.getByRole('button', { name: /^Add BUU33700/ }).click();

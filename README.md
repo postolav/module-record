@@ -15,9 +15,9 @@ two-card picker.
 
 Records drive the ranking in `src/lib/records.ts`: records for the student's own Trinity modules and all mobility-window records are used, pending
 ones are ignored, and "Counted for 3 of 4" shows the raw numbers. Records are shared through a Supabase database. Anyone can
-read them; adding one needs a sign-in link sent to a tcd.ie address. The plan itself never leaves the browser.
+read them; adding one needs a code emailed to a tcd.ie address. The plan itself never leaves the browser.
 
-Two more pages: `/signin` (where the emailed link leads) and `/privacy` (the Privacy Policy).
+One more page: `/privacy` (the Privacy Policy).
 
 ## Run it
 
@@ -49,16 +49,16 @@ npm run db:stop
 1. **Supabase:** create a project in an EU region (Ireland). In **SQL Editor**, run `supabase/migrations/20261220000000_records.sql` once.
 2. **Authentication > Hooks:** add a "Before User Created" hook, type Postgres, function `public.only_tcd_emails`.
    Without it, anyone with any email address can sign up.
-3. **Authentication > Emails > SMTP settings:** turn on custom SMTP. For Gmail: host `smtp.gmail.com`, port `587`, the Gmail
-   address as both sender and username, and an app password (Google Account > Security, needs 2-step verification). Sender name: Module Record.
-4. **Authentication > Emails > Templates:** set both **Confirm sign up** and **Magic link** to the subject "Sign in to Module Record"
-   and the contents of `supabase/templates/sign_in.html`.
-5. **Authentication > Sign In / Providers:** keep Email on with "Confirm email" on, and anonymous sign-ins off.
-6. **Authentication > URL Configuration:** set the Site URL to the Vercel address, and add `<vercel address>/signin/` and
-   `http://localhost:3000/signin/` to the redirect URLs.
-7. **Settings:** copy `.env.example` to `.env.local` and fill in the project URL and the publishable key. Never use the secret key.
-8. **Vercel:** import the Git repository, add the same two variables, deploy.
-9. **Gmail:** delete sent sign-in emails at least every 30 days, as the Privacy Policy promises.
+3. **Authentication > Emails > SMTP settings:** turn on custom SMTP. For Resend: host `smtp.resend.com`, port `465`, username `resend`,
+   and an API key with sending access only as the password. The sender must be on a domain verified in Resend. Sender name: Module Record.
+4. **Authentication > Emails > Templates:** set both **Confirm sign up** and **Magic link** to the subject
+   `{{ .Token }} is your Module Record code` and the contents of `supabase/templates/sign_in_code.html`.
+   Do not put a sign-in link in them: TCD's mail filter can open links, which uses up the code too.
+5. **Authentication > Sign In / Providers:** keep Email on with "Confirm email" on and an OTP length of 6, and anonymous sign-ins off.
+6. **Authentication > URL Configuration:** set the Site URL to the Vercel address.
+7. **Vercel:** import the Git repository, add the two variables from `.env.example` with the real project URL and publishable key
+   (type "Config"), deploy. Never use the secret key.
+8. **Your computer:** `.env.local` holds the same two variables. Point it at the local test database for development.
 
 The time limits in the Privacy Policy are applied by `private.delete_expired()`, which runs every night. Change both together,
 and change `POLICY_VERSION` in `src/lib/privacy.ts`. To remove a false record, delete its row in the Supabase Table Editor.

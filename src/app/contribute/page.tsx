@@ -224,7 +224,7 @@ export default function ContributePage() {
           <MineCard onSignIn={() => setSigningIn(true)} />
         </div>
       )}
-      {/* Closes by itself when the link is opened in another tab of this browser. */}
+      {/* Closes by itself once the person is signed in, here or in another tab. */}
       <SignInDialog open={signingIn && status === 'out'} onClose={() => setSigningIn(false)} />
 
       <div className={p.footer}>

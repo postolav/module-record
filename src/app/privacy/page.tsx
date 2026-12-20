@@ -31,7 +31,7 @@ export default function PrivacyPage() {
       <h3>Your account</h3>
       <p>
         Your tcd.ie email address, when your account was created, when you last signed in, and when you agreed to this policy. We use the address to
-        email you sign-in links and to make sure that only people with a Trinity address add records. We do not send newsletters.
+        email you sign-in codes and to make sure that only people with a Trinity address add records. We do not send newsletters.
       </p>
       <h3>Your records</h3>
       <p>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
       <h2>Your consent</h2>
       <p>We rely on your consent, and ask for it twice:</p>
       <ul>
-        <li>When you ask for a sign-in link, you agree to us storing your email address.</li>
+        <li>When you ask for a sign-in code, you agree to us storing your email address.</li>
         <li>Each time you click “Add record”, you agree to us storing that record and showing it publicly.</li>
       </ul>
       <p>
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
       <ul>
         <li><b>Supabase</b> hosts the database and sign-in. The database is in the European Union.</li>
         <li><b>Vercel</b> hosts the website.</li>
-        <li><b>Google</b> delivers the sign-in emails through a Gmail account used only for this project.</li>
+        <li><b>Resend</b> delivers the sign-in emails.</li>
       </ul>
       <p>
         These companies may process some data outside the European Economic Area, under the safeguards in their own data protection terms. We do not sell
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
       <ul>
         <li><b>Your account:</b> deleted 12 months after you last signed in. An address that was entered but never confirmed is deleted after 7 days.</li>
         <li><b>Your records:</b> deleted 5 years after the exchange year ends.</li>
-        <li><b>Sign-in emails:</b> our sent copies are deleted within 30 days.</li>
+        <li><b>Sign-in emails:</b> Resend deletes its copies after 30 days.</li>
       </ul>
       <p>
         If your account is deleted because you have not signed in for 12 months, your records stay until their own limit, but nothing links them to you
