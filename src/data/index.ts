@@ -10,10 +10,8 @@ export const tcdModules = tcd as HomeModule[];
 export const hostRules = rulesJson as HostRules;
 export const layers = layersJson as Layers;
 
-/** Modules a student has normally completed before going abroad (Junior and Senior Freshman). */
-export const completedCandidates = tcdModules.filter((m) => m.yearOfStudy < 3);
-/** Junior Sophister modules: shown for reference only. */
-export const referenceModules = tcdModules.filter((m) => m.yearOfStudy === 3);
+/** Junior Sophister (third-year) modules: what a student would take at Trinity instead of going abroad. */
+export const homeModules = tcdModules.filter((m) => m.yearOfStudy === 3);
 
 export function latestDate(dates: string[]): string {
   return [...dates].sort().at(-1) as string;

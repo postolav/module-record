@@ -1,6 +1,24 @@
-.statement { background: var(--warnbg); border-left: 4px solid var(--warn); padding: 10px 14px; border-radius: 6px; font-weight: 500; max-width: 68ch; }
-.scroll { overflow-x: auto; }
-.totals { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 10px 0 24px; }
-.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 8px; }
-.preview summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 500; }
-.textarea { width: 100%; font: 14px/1.5 ui-monospace, Consolas, monospace; }
+.done { display: grid; gap: 10px; justify-items: center; margin-bottom: 24px; padding: 28px 24px 16px; border: 1px solid var(--rule); border-radius: 16px; text-align: center; }
+.done h2 { margin: 0; font: 600 22px/1.3 var(--sans); }
+.done p { margin: 0; }
+.status { min-height: 1.5em; font-size: 14px; color: var(--mute); }
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.plain li:last-child { border-bottom: 0; }
+.plain a { display: inline-block; margin-top: 4px; font-size: 14px; }
+.text { margin-top: 12px; }
+.textSummary { min-height: 44px; padding-block: 10px; cursor: pointer; color: var(--mute); }
+.text textarea { width: 100%; font: 14px/1.5 ui-monospace, Consolas, monospace; }
+.source { margin: 16px 0 0; max-width: none; font-size: 13px; color: var(--mute); }
+
+/* The two labels share one grid cell, so the button keeps its size while they swap. */
+.copy { display: inline-grid; min-width: 210px; overflow: hidden; transition: transform 0.15s ease; }
+.copy[data-copied] { transform: scale(1.03); }
+.label { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: transform 0.25s ease, opacity 0.2s ease; }
+.label:first-child { opacity: 1; transform: translateY(0); }
+.label:last-child { opacity: 0; transform: translateY(100%); }
+.copy[data-copied] .label:first-child { opacity: 0; transform: translateY(-100%); }
+.copy[data-copied] .label:last-child { opacity: 1; transform: translateY(0); }
+.check { stroke-dasharray: 24; stroke-dashoffset: 24; }
+.copy[data-copied] .check { animation: draw 0.35s 0.15s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }

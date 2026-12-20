@@ -1,8 +1,21 @@
 # Module Record (prototype)
 
-Independent student project. A static web app that helps a Trinity Business student plan, check and draft a Learning
+Independent student project. A static web app that helps a Trinity Business student pick, check and draft a Learning
 Agreement for Maastricht University SBE. Every course fact carries its source and capture date. Nothing is presented
-as approved. Built from the PRD (`Module_Record_PRD.md`), Must Have requirements REQ01–REQ10.
+as approved. Built from the PRD (`Module_Record_PRD.md`), Must Have requirements REQ01–REQ10, then reshaped around a
+two-card picker.
+
+## Screens
+
+1. **Start**
+2. **Trinity modules** (`/setup`): semester, and the third-year modules the student would take at home
+3. **Maastricht courses** (`/shortlist`): courses ranked by past students' records, with the plan checks beside the picks
+4. **Draft** (`/draft`): the list to copy for the coordinator
+5. **Contribute** (`/contribute`): past students record which course replaced which Trinity module and whether it counted
+
+Records drive the ranking in `src/lib/records.ts`: only records for the student's own Trinity modules are used, pending
+ones are ignored, and "Counted for 3 of 4" shows the raw numbers. The app starts with no records. They are kept in this
+browser only (`moduleRecord.records.v1`); sharing them between students needs a server, consent and ethics approval.
 
 ## Run it
 
@@ -33,11 +46,12 @@ The build prints a notice (it does not fail) when TCD assessment weights do not 
 
 ## Where the logic lives
 
-- `src/rules/`: pure functions `courseWarnings` (R1–R5) and `checkPlan` (R6–R10, R8b). No UI.
+- `src/rules/`: pure functions `courseWarnings` (R3–R5) and `checkPlan` (R7, R10). No UI.
 - `src/state/`: plan reducer, localStorage persistence (`moduleRecord.plan.v1`), step guards.
+- `src/components/Picker.tsx`: the card, row, progress bar and footer shared by every step.
 - `src/app/`: the five screens. `src/lib/copy.ts` holds the only text allowed to use "match", "approved" or "equivalent".
 
 ## Not built yet (later backlog)
 
-Contribute screen (REQ12), coordinator questions and rule R11 (REQ13), print view and plan export (REQ19),
+Shared, consented collection of records (REQ20), coordinator questions and rule R11 (REQ13), print view and plan export (REQ19),
 decision-record page (REQ17), "What you bring" panel (REQ18), axe accessibility suite (REQ16, partly).

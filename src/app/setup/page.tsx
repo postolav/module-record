@@ -1,99 +1,69 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { CalendarCheck, CalendarDays, Coins } from 'lucide-react';
-import { completedCandidates, hostRules, referenceModules } from '../../data';
-import { daysBetween, displayYear, formatDate, nextYear } from '../../lib/dates';
+import { CirclePlus } from 'lucide-react';
+import { homeModules, hostCourses, hostRules } from '../../data';
 import { SEMESTER_LABEL } from '../../lib/labels';
-import type { Semester } from '../../lib/schemas';
-import { periodsForSemester } from '../../rules';
+import { homeInSemester, homePicks } from '../../lib/progress';
+import type { HomeModule, Semester } from '../../lib/schemas';
 import { resolveShortlist } from '../../rules';
-import { hostCourses } from '../../data';
 import { usePlan } from '../../state/PlanProvider';
 import { ConfirmDialog } from '../../components/ConfirmDialog';
 import { Loading } from '../../components/Loading';
-import { MetaItem, MetaRow, TitleRow, WebLink } from '../../components/Meta';
-import { NextBar } from '../../components/NextBar';
-import s from './setup.module.css';
+import { HomeMeta } from '../../components/Meta';
+import { ModuleSheet } from '../../components/ModuleSheet';
+import { EmptyCard, PickRow, PickerCard, StepFooter, StepHeader } from '../../components/Picker';
+import s from '../../components/Picker.module.css';
 
 const SEMESTERS: Semester[] = ['semester1', 'semester2', 'fullYear'];
 
 export default function SetupPage() {
-  const { plan, dispatch, ready, today } = usePlan();
+  const { plan, dispatch, ready } = usePlan();
   const [pending, setPending] = useState<Semester | null>(null);
+  const [open, setOpen] = useState<HomeModule | null>(null);
+  const [said, setSaid] = useState('');
   const [target, setTarget] = useState(String(plan.ectsTarget));
   useEffect(() => setTarget(String(plan.ectsTarget)), [plan.ectsTarget]);
 
   if (!ready) return <Loading />;
 
-  const dataYear = hostRules.dataYear;
-  const laterYear = nextYear(dataYear);
-  const closedCount = hostRules.periods.filter((p) => daysBetween(today, p.registrationDeadline) < 0).length;
+  const picks = homePicks(plan, homeModules);
+  const available = homeModules.filter((m) => homeInSemester(m, plan.semester) && !plan.homeModules.includes(m.code));
+  const ects = picks.reduce((sum, m) => sum + m.ects, 0);
+  const goal = plan.ectsTarget * (plan.semester === 'fullYear' ? 2 : 1);
 
+  const outside = (semester: Semester) => resolveShortlist({ ...plan, semester }, hostCourses, hostRules).outOfSemester.length;
   function chooseSemester(next: Semester) {
-    if (plan.semester === next) return;
-    if (plan.semester !== null && plan.shortlist.length > 0) {
-      const after = resolveShortlist({ ...plan, semester: next }, hostCourses, hostRules);
-      const before = resolveShortlist(plan, hostCourses, hostRules);
-      if (after.outOfSemester.length !== before.outOfSemester.length) {
-        setPending(next);
-        return;
-      }
-    }
-    dispatch({ type: 'setSemester', semester: next });
+    if (plan.semester !== null && outside(next) > outside(plan.semester)) setPending(next);
+    else dispatch({ type: 'setSemester', semester: next });
   }
 
-  const outCount = pending ? resolveShortlist({ ...plan, semester: pending }, hostCourses, hostRules).outOfSemester.length : 0;
-  const ok = plan.year !== null && plan.semester !== null;
+  function toggle(code: string) {
+    const added = !plan.homeModules.includes(code);
+    dispatch({ type: 'toggleHome', code });
+    setSaid(`${code} ${added ? 'added to' : 'removed from'} your modules`);
+  }
+
+  let blocked: string | null = null;
+  if (plan.semester === null) blocked = 'Choose your semester.';
+  else if (picks.length === 0) blocked = 'Add at least one Trinity module.';
 
   return (
     <>
-      <h1>Set up your exchange</h1>
-      <p className="mute">Your progress is automatically saved in this browser.</p>
+      <StepHeader step={1} fill={goal > 0 ? ects / goal : 1} title="Select your home modules">
+        Pick what you would take in third year if you stayed at Trinity.
+      </StepHeader>
 
-      <fieldset>
-        <legend>Academic year of your exchange</legend>
-        <label className="choice">
-          <input type="radio" name="year" checked={plan.year === dataYear} onChange={() => dispatch({ type: 'setYear', year: dataYear })} />
-          <div>
-            <b>{displayYear(dataYear)}</b>
-            <span className="hint">
-              SBE dates are published for this year.{' '}
-              {closedCount > 0 ? `${closedCount} of ${hostRules.periods.length} registration deadlines have already passed.` : 'No registration deadline has passed yet.'}
-            </span>
-          </div>
-        </label>
-        <label className="choice">
-          <input type="radio" name="year" checked={plan.year === laterYear} onChange={() => dispatch({ type: 'setYear', year: laterYear })} />
-          <div>
-            <b>{displayYear(laterYear)}</b>
-            <span className="hint">
-              SBE has not published these dates yet. The {displayYear(dataYear)} dates are shown for reference.
-            </span>
-          </div>
-        </label>
-      </fieldset>
-
-      <fieldset>
-        <legend>Exchange semester</legend>
-        {SEMESTERS.map((sem) => {
-          const ps = periodsForSemester(hostRules, sem);
-          return (
-            <label key={sem} className="choice">
-              <input type="radio" name="semester" checked={plan.semester === sem} onChange={() => chooseSemester(sem)} />
-              <div>
-                <b>{SEMESTER_LABEL[sem]}</b>
-                <span className="hint">Periods {ps.join(', ')}</span>
-              </div>
-            </label>
-          );
-        })}
-      </fieldset>
-
-      <fieldset>
-        <legend>ECTS target per semester</legend>
+      <div className={s.controls}>
         <div className="field">
-          <label htmlFor="target">ECTS to aim for in each semester</label>
+          <label htmlFor="semester">Semester abroad</label>
+          <select id="semester" value={plan.semester ?? ''} onChange={(e) => chooseSemester(e.target.value as Semester)}>
+            <option value="" disabled>Choose…</option>
+            {SEMESTERS.map((x) => <option key={x} value={x}>{SEMESTER_LABEL[x]}</option>)}
+          </select>
+        </div>
+        <div className="field">
+          <label htmlFor="target">ECTS per semester</label>
           <input
             id="target"
             type="number"
@@ -102,57 +72,49 @@ export default function SetupPage() {
             max={60}
             step={0.5}
             value={target}
-            aria-describedby="target-hint"
-            className={s.target}
             onChange={(e) => {
               setTarget(e.target.value);
               const v = e.target.valueAsNumber;
               if (Number.isFinite(v) && v >= 0 && v <= 60) dispatch({ type: 'setTarget', value: v });
             }}
           />
-          <span id="target-hint">Default 30. Confirm your target with your coordinator.</span>
         </div>
-      </fieldset>
+      </div>
 
-      <fieldset>
-        <legend>Trinity modules you have already completed</legend>
-        <p className="small mute">
-          Your Junior Freshman and Senior Freshman modules. Untick any you have not taken.
-        </p>
-        {completedCandidates.map((m) => (
-          <label key={m.code} className={`choice ${s.row}`}>
-            <input
-              type="checkbox"
-              checked={plan.completedModules.includes(m.code)}
-              onChange={() => dispatch({ type: 'toggleModule', code: m.code })}
-            />
-            <div>
-              <TitleRow code={m.code} title={m.name} />
-              <MetaRow>
-                <MetaItem icon={<Coins size={15} />}>{m.ects} ECTS</MetaItem>
-                <MetaItem icon={<CalendarDays size={15} />}>{m.term.charAt(0).toUpperCase() + m.term.slice(1)}</MetaItem>
-                <MetaItem icon={<CalendarCheck size={15} />}>Captured {formatDate(m.capturedAt)}</MetaItem>
-              </MetaRow>
+      <div aria-live="polite" className="sr-only">{said}</div>
+      <div className={s.grid}>
+        <PickerCard id="available" title="Available modules">
+          {available.length === 0 ? (
+            <EmptyCard>{plan.semester === null ? 'Choose a semester to see your Trinity modules.' : 'All available modules are in your picks.'}</EmptyCard>
+          ) : (
+            <div className={s.scroll}>
+              <ul className={s.list} aria-labelledby="available">
+                {available.map((m) => (
+                  <PickRow key={m.code} code={m.code} title={m.name} url={m.url} action="add" meta={<HomeMeta module={m} />} onToggle={() => toggle(m.code)} onOpen={() => setOpen(m)} />
+                ))}
+              </ul>
             </div>
-            <WebLink href={m.url} label={`Open the module outline for ${m.code} ${m.name}`} />
-          </label>
-        ))}
-        <details className={s.ref}>
-          <summary>Trinity Junior Sophister modules, for reference ({referenceModules.length})</summary>
-          <p className="small mute">
-            What you would take at Trinity in your third year. Shown so you can see what you would be replacing. This list does not
-            link any Trinity module to a Maastricht course.
-          </p>
-        </details>
-      </fieldset>
+          )}
+        </PickerCard>
 
-      <NextBar
-        backHref="/"
-        nextHref="/shortlist/"
-        nextLabel="Next: Shortlist"
-        blockedReason={ok ? null : 'Choose an academic year and a semester to continue.'}
-      />
+        <PickerCard full id="yours" title="Your modules" aside={<span className={s.aside} data-testid="home-ects"><b>{ects}</b> of {goal} ECTS</span>}>
+          {picks.length === 0 ? (
+            <EmptyCard>Click the <CirclePlus size={15} role="img" aria-label="plus" /> button to add modules you would take at Trinity.</EmptyCard>
+          ) : (
+            <div className={s.scroll}>
+              <ul className={s.list} aria-labelledby="yours">
+                {picks.map((m) => (
+                  <PickRow key={m.code} code={m.code} title={m.name} url={m.url} action="remove" meta={<HomeMeta module={m} />} onToggle={() => toggle(m.code)} onOpen={() => setOpen(m)} />
+                ))}
+              </ul>
+            </div>
+          )}
+        </PickerCard>
+      </div>
 
+      <StepFooter backHref="/" nextHref="/shortlist/" blockedReason={blocked} />
+
+      <ModuleSheet module={open} picked={open !== null && plan.homeModules.includes(open.code)} onToggle={toggle} onClose={() => setOpen(null)} />
       <ConfirmDialog
         open={pending !== null}
         title="Change your semester?"
@@ -165,10 +127,9 @@ export default function SetupPage() {
         }}
       >
         <p>
-          {outCount} of your shortlisted {outCount === 1 ? 'course runs' : 'courses run'} outside the periods of{' '}
-          {pending ? SEMESTER_LABEL[pending] : ''}.
+          {pending && outside(pending)} of your Maastricht courses will fall outside {pending && SEMESTER_LABEL[pending]}. They are
+          kept, but left out of your plan unless you change back.
         </p>
-        <p>They are not deleted. They move to &ldquo;Out of semester&rdquo; and are left out of the checks.</p>
       </ConfirmDialog>
     </>
   );

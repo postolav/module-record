@@ -21,7 +21,7 @@ describe('interface wording', () => {
   });
   it('the disclaimers themselves exist', () => {
     const copy = readFileSync('src/lib/copy.ts', 'utf8');
-    expect(copy).toContain('Independent student project. Not academic advice. Not affiliated with TCD or Maastricht University.');
+    expect(copy).toContain('This is an independent student project illustrating module selection that is informed by archive data. Not academic advice. Not affiliated with TCD or Maastricht University.');
     expect(copy).toContain('This is a draft. No course on this list has been approved by TCD.');
   });
 });

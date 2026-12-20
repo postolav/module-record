@@ -1,5 +1,6 @@
-import { ExternalLink } from 'lucide-react';
+import { CalendarDays, Coins, Languages } from 'lucide-react';
 import type { ReactNode } from 'react';
+import type { HomeModule, HostCourse } from '../lib/schemas';
 import s from './Meta.module.css';
 
 /** Code pill followed by a bold title. */
@@ -35,11 +36,24 @@ export function languageName(code: string): string {
   }
 }
 
-/** Icon-only link button to the module's page on the web. Opens in a new tab. */
-export function WebLink({ href, label }: { href: string; label: string }) {
+export function HomeMeta({ module: m }: { module: HomeModule }) {
   return (
-    <a href={href} target="_blank" rel="noreferrer" className="btn quiet icon" aria-label={`${label} (opens in a new tab)`} title={label}>
-      <ExternalLink size={18} aria-hidden="true" />
-    </a>
+    <MetaRow>
+      <MetaItem icon={<Coins size={15} />}>{m.ects} ECTS</MetaItem>
+      <MetaItem icon={<CalendarDays size={15} />}>{m.term.charAt(0).toUpperCase() + m.term.slice(1)}</MetaItem>
+    </MetaRow>
+  );
+}
+
+/** `lead` goes before the facts (the past-student badge), `children` after them. */
+export function HostMeta({ course: c, lead, children }: { course: HostCourse; lead?: ReactNode; children?: ReactNode }) {
+  return (
+    <MetaRow>
+      {lead}
+      <MetaItem icon={<Coins size={15} />}>{c.ects} ECTS</MetaItem>
+      {c.language.length > 0 && <MetaItem icon={<Languages size={15} />}>{c.language.map(languageName).join(', ')}</MetaItem>}
+      <MetaItem icon={<CalendarDays size={15} />}>{c.periods.length > 1 ? 'Periods' : 'Period'} {c.periods.join(', ')}</MetaItem>
+      {children}
+    </MetaRow>
   );
 }

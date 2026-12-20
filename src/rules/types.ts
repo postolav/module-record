@@ -1,4 +1,4 @@
-export type Level = 'error' | 'warning' | 'info';
+export type Level = 'warning' | 'info';
 
 export interface RuleMessage {
   id: string;

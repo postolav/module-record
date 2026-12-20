@@ -46,3 +46,8 @@ export function resolveShortlist(plan: Plan, courses: HostCourse[], rules: HostR
   }
   return { inPlan, outOfSemester };
 }
+
+/** The period a new pick starts in: the first of the course's periods inside the chosen semester. */
+export function defaultPeriod(course: HostCourse, allowed: number[]): number {
+  return course.periods.find((p) => allowed.includes(p)) ?? (course.periods[0] as number);
+}

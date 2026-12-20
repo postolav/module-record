@@ -1,11 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { ChevronDown, TriangleAlert } from 'lucide-react';
+import { TriangleAlert } from 'lucide-react';
+import { Accordion } from '../components/Accordion';
 import { earliestDate, hostCourses, hostCapturedAt, latestDate, layers, tcdModules } from '../data';
 import { formatDate } from '../lib/dates';
 import { START_NOTE } from '../lib/copy';
 import { usePlan } from '../state/PlanProvider';
+import { useRecords } from '../state/RecordsProvider';
 import s from './start.module.css';
 
 const STATUS = {
@@ -26,12 +28,14 @@ function datasetDates(d: 'host' | 'tcd' | 'both' | null): string[] {
 
 export default function StartPage() {
   const { plan, dispatch } = usePlan();
+  const { records } = useRecords();
+  const decisions = layers.decisionsRecorded + records.filter((r) => r.outcome !== 'pending').length;
   return (
     <div className={s.page}>
-      <p className="mute small">Trinity Business → Maastricht University SBE · outgoing exchange</p>
+      {/* <p className="mute small">Trinity Business → Maastricht University SBE · outgoing exchange</p> */}
       <h1>Plan your Learning Agreement</h1>
       <p>
-       Pick your exchange semester, shortlist modules, check the list against  published limits & deadlines, then take a draft to your coordinator. Every fact shows where it came from and when it was captured.
+       Pick your exchange semester, shortlist modules, check the list against  published limits, then take a draft to your coordinator. Every fact shows where it came from and when it was captured.
       </p>
       <div className={s.figs}>
         <div className={s.stat}>
@@ -43,7 +47,7 @@ export default function StartPage() {
           <span className={s.cap}><strong>Trinity modules</strong> in the dataset</span>
         </div>
         <div className={s.stat}>
-          <b className={`${s.num} ${s.zero}`}>{layers.decisionsRecorded}</b>
+          <b className={`${s.num} ${decisions === 0 ? s.zero : ''}`}>{decisions}</b>
           <span className={s.cap}><strong>past TCD decisions</strong> on record</span>
         </div>
       </div>
@@ -52,11 +56,7 @@ export default function StartPage() {
         <p>{START_NOTE}</p>
       </div>
 
-      <details className={s.accordion}>
-        <summary className={s.summary}>
-          <span>What would make a plan trustworthy?</span>
-          <ChevronDown className={s.chevron} size={22} aria-hidden="true" />
-        </summary>
+      <Accordion title="What would make a plan trustworthy?">
       <ol className={s.layers}>
         {layers.layers.map((l) => (
           <li key={l.n} className={`${s.layer} ${l.status === 'missing' ? s.gap : ''}`}>
@@ -70,13 +70,13 @@ export default function StartPage() {
                 <p key={t} className="small mute">{t}</p>
               ))}
               {l.status === 'missing' && (
-                <p className="small mute">{layers.decisionsRecorded} decisions recorded so far.</p>
+                <p className="small mute">{decisions} {decisions === 1 ? 'decision' : 'decisions'} recorded so far.</p>
               )}
             </div>
           </li>
         ))}
       </ol>
-      </details>
+      </Accordion>
 
       <div className={s.cta}>
       <Link href="/setup/" className="btn primary" onClick={() => dispatch({ type: 'start' })}>

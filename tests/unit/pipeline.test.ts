@@ -26,6 +26,10 @@ describe('host course parsing', () => {
       exchangeEligible: true,
     });
   });
+  it('keeps the description, trimmed, with its paragraph breaks', () => {
+    const [c] = host({ description: '  First para.\nSecond para.  ' });
+    expect(c?.description).toBe('First para.\nSecond para.');
+  });
   it('keeps real numeric weights and treats empty JSON columns as empty', () => {
     const [c] = host({ assessment: '[{"label":"Exam","weight":40}]', language: '', learningOutcomes: '' });
     expect(c?.assessment[0]?.weight).toBe(40);

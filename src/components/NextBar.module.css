@@ -1,4 +1,0 @@
-.bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--rule); }
-.right { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: flex-end; }
-.reason { margin: 0; font-size: 14px; color: var(--mute); max-width: 44ch; text-align: right; }
-@media (max-width: 480px) { .reason { text-align: left; } .right { justify-content: flex-start; } }

@@ -39,7 +39,7 @@ export function StartOver() {
           }
         }}
       >
-        <p>This clears your exchange set-up and your shortlist from this browser. It cannot be undone.</p>
+        <p>This clears the modules and courses you picked from this browser. Records you added on Contribute stay. It cannot be undone.</p>
       </ConfirmDialog>
     </>
   );

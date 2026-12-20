@@ -1,4 +1,3 @@
-import { completedCandidates } from '../data';
 import { planSchema, type Plan, type Role, type Semester, type ShortlistItem } from '../lib/schemas';
 
 export const STORAGE_KEY = 'moduleRecord.plan.v1';
@@ -7,10 +6,9 @@ export const DEFAULT_TARGET = 30;
 export function newPlan(): Plan {
   return {
     version: 1,
-    year: null,
     semester: null,
     ectsTarget: DEFAULT_TARGET,
-    completedModules: completedCandidates.map((m) => m.code),
+    homeModules: [],
     shortlist: [],
     notes: '',
     started: false,
@@ -31,15 +29,13 @@ export function parsePlan(raw: string | null): Plan | null {
 export type Action =
   | { type: 'hydrate'; plan: Plan }
   | { type: 'start' }
-  | { type: 'setYear'; year: string }
   | { type: 'setSemester'; semester: Semester }
   | { type: 'setTarget'; value: number }
-  | { type: 'toggleModule'; code: string }
+  | { type: 'toggleHome'; code: string }
   | { type: 'add'; code: string; role: Role; period: number }
   | { type: 'remove'; code: string }
   | { type: 'setRole'; code: string; role: Role }
   | { type: 'setPeriod'; code: string; period: number }
-  | { type: 'swap'; a: string; b: string }
   | { type: 'reset' };
 
 const renumber = (list: ShortlistItem[]): ShortlistItem[] => list.map((s, i) => ({ ...s, rank: i + 1 }));
@@ -50,18 +46,16 @@ export function reducer(state: Plan, action: Action): Plan {
       return action.plan;
     case 'start':
       return { ...state, started: true };
-    case 'setYear':
-      return { ...state, year: action.year };
     case 'setSemester':
       return { ...state, semester: action.semester };
     case 'setTarget':
       return { ...state, ectsTarget: action.value };
-    case 'toggleModule':
+    case 'toggleHome':
       return {
         ...state,
-        completedModules: state.completedModules.includes(action.code)
-          ? state.completedModules.filter((c) => c !== action.code)
-          : [...state.completedModules, action.code],
+        homeModules: state.homeModules.includes(action.code)
+          ? state.homeModules.filter((c) => c !== action.code)
+          : [...state.homeModules, action.code],
       };
     case 'add': {
       const exists = state.shortlist.some((s) => s.code === action.code);
@@ -76,14 +70,6 @@ export function reducer(state: Plan, action: Action): Plan {
       return { ...state, shortlist: state.shortlist.map((s) => (s.code === action.code ? { ...s, role: action.role } : s)) };
     case 'setPeriod':
       return { ...state, shortlist: state.shortlist.map((s) => (s.code === action.code ? { ...s, period: action.period } : s)) };
-    case 'swap': {
-      const list = [...state.shortlist];
-      const i = list.findIndex((s) => s.code === action.a);
-      const j = list.findIndex((s) => s.code === action.b);
-      if (i < 0 || j < 0) return state;
-      [list[i], list[j]] = [list[j] as ShortlistItem, list[i] as ShortlistItem];
-      return { ...state, shortlist: renumber(list) };
-    }
     case 'reset':
       return newPlan();
   }

@@ -2,10 +2,10 @@ import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 
 const courses: { code: string; periods: number[] }[] = JSON.parse(readFileSync('src/data/generated/host_courses.json', 'utf8'));
-const semester1Count = courses.filter((c) => c.periods.some((p) => p === 1 || p === 2)).length;
+const semester1 = courses.filter((c) => c.periods.some((p) => p === 1 || p === 2));
 
 test.beforeEach(async ({ page }) => {
-  // 20 December 2026, local time. Fixed so deadline messages are repeatable.
+  // 20 December 2026, local time. Fixed so the date is repeatable.
   await page.clock.setFixedTime(new Date(2026, 11, 20, 10, 0, 0));
 });
 
@@ -14,149 +14,192 @@ async function noHorizontalScroll(page: Page) {
   expect(over).toBeLessThanOrEqual(0);
 }
 
-async function setup(page: Page, year: '2026–27' | '2027–28', sem: RegExp) {
-  await page.goto('/');
-  await page.getByRole('link', { name: 'Start my plan' }).click();
-  await expect(page).toHaveURL(/\/setup\/?$/);
-  await page.getByRole('radio', { name: new RegExp('^' + year) }).check();
-  await page.getByRole('radio', { name: sem }).check();
-  await page.getByRole('button', { name: 'Next: Shortlist' }).click();
+const card = (page: Page, name: string) => page.getByRole('region', { name });
+const add = (page: Page, code: string) => page.getByRole('button', { name: new RegExp(`^Add ${code}`) }).click();
+const next = (page: Page) => page.getByRole('button', { name: 'Next' });
+
+/** Step 1 with one Trinity module, then on to step 2. */
+async function setup(page: Page, semester: string, home = 'BUU33700') {
+  await page.goto('/setup/');
+  await page.getByLabel('Semester abroad').selectOption({ label: semester });
+  await add(page, home);
+  await next(page).click();
   await expect(page).toHaveURL(/\/shortlist\/?$/);
 }
 
-const addChoice = (page: Page, code: string) =>
-  page.locator(`[data-code="${code}"]`).getByRole('button', { name: /Add as Choice/ }).click();
+async function contribute(page: Page, host: string, home: string, outcome: string) {
+  await page.getByLabel('Year of your exchange').selectOption('2025-26');
+  await page.getByLabel('Maastricht course you took').selectOption(host);
+  await page.getByLabel('Trinity module it replaced').selectOption(home);
+  await page.getByRole('radio', { name: outcome }).check();
+  await page.getByRole('button', { name: 'Add record' }).click();
+}
 
-test('Start to Draft for 2027–28, Semester 1', async ({ page }) => {
+test('Start to Draft, Semester 1', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByText('Independent student project. Not academic advice. Not affiliated with TCD or Maastricht University.').first()).toBeVisible();
-  await expect(page.getByText('captured 11 September 2026').first()).toBeHidden();
-  await page.getByText('What would make a plan trustworthy?').click();
-  await expect(page.getByText('captured 11 September 2026').first()).toBeVisible();
+  await expect(page.getByText('This is an independent student project illustrating module selection that is informed by archive data. Not academic advice. Not affiliated with TCD or Maastricht University.').first()).toBeVisible();
   await noHorizontalScroll(page);
-
   await page.getByRole('link', { name: 'Start my plan' }).click();
-  await expect(page.getByRole('button', { name: 'Next: Shortlist' })).toBeDisabled();
-  await expect(page.getByLabel('ECTS to aim for in each semester')).toHaveValue('30');
-  await expect(page.getByRole('checkbox')).toHaveCount(11);
-  for (const box of await page.getByRole('checkbox').all()) await expect(box).toBeChecked();
-  await page.getByRole('radio', { name: /2027–28/ }).check();
-  await expect(page.getByRole('button', { name: 'Next: Shortlist' })).toBeDisabled();
-  await page.getByRole('radio', { name: /Semester 1/ }).check();
+
+  // Step 1: Trinity modules
+  await expect(page.getByRole('heading', { name: 'Select your home modules' })).toBeVisible();
+  await expect(page.getByText('Step 1 of 3')).toBeVisible();
+  await expect(page.getByText('Choose a semester to see your Trinity modules.')).toBeVisible();
+  await expect(next(page)).toBeDisabled();
+  await page.getByLabel('Semester abroad').selectOption({ label: 'Semester 1' });
+  await expect(card(page, 'Available modules').locator('[data-code]')).toHaveCount(11);
+  await expect(page.getByText('Add at least one Trinity module.')).toBeVisible();
+  await add(page, 'BUU33700');
+  await add(page, 'BUU33590');
+  await expect(card(page, 'Your modules').locator('[data-code]')).toHaveCount(2);
+  await expect(card(page, 'Available modules').locator('[data-code]')).toHaveCount(9);
+  await expect(page.getByTestId('home-ects')).toHaveText('10 of 30 ECTS');
+  await page.getByRole('button', { name: /^Remove BUU33590/ }).click();
+  await expect(page.getByTestId('home-ects')).toHaveText('5 of 30 ECTS');
   await noHorizontalScroll(page);
-  await page.getByRole('button', { name: 'Next: Shortlist' }).click();
+  await next(page).click();
 
-  // Shortlist: only Semester 1 courses by default, "N of M".
-  await expect(page.getByTestId('count')).toHaveText(`${semester1Count} of ${semester1Count} courses`);
-  await expect(page.getByRole('button', { name: 'Next: Check' })).toBeDisabled();
-  await page.getByLabel('Search code, title or learning outcome').fill('marketing');
-  await expect(page.getByTestId('count')).not.toHaveText(`${semester1Count} of ${semester1Count} courses`);
-  await expect(page.getByTestId('count')).toContainText(`of ${semester1Count} courses`);
-  await addChoice(page, 'EBC2063');
-  await page.getByLabel('Search code, title or learning outcome').fill('');
-  await addChoice(page, 'EBC2054');
-  await addChoice(page, 'EBC2062');
-  await page.locator('[data-code="EBC2064"]').getByRole('button', { name: /Add as Backup/ }).click();
+  // Step 2: every semester 1 course, in code order, because there are no records
+  const available = card(page, 'Available modules');
+  await expect(available.locator('[data-code]')).toHaveCount(semester1.length);
+  await expect(available.getByText(/No recommendations for your Trinity modules yet/)).toBeVisible();
+  await expect(next(page)).toBeDisabled();
+  await page.getByRole('searchbox', { name: 'Search courses' }).fill('marketing');
+  expect(await available.locator('[data-code]').count()).toBeLessThan(semester1.length);
+  await add(page, 'EBC2063');
+  await page.getByRole('searchbox', { name: 'Search courses' }).fill('');
+  await add(page, 'EBC2054');
+  await add(page, 'EBC2062');
+  await expect(page.getByTestId('host-ects')).toHaveText('19.5 of 30 ECTS');
+  await expect(page.getByText('Plan is 10.5 ECTS below your target (19.5 of 30).')).toBeVisible();
+  await expect(next(page)).toBeEnabled();
 
-  // Course detail opens in place and shows provenance.
-  await page.locator('[data-code="EBC2030"]').getByRole('button', { name: /Details/ }).click();
-  const drawer = page.getByRole('dialog');
-  await expect(drawer).toBeVisible();
-  await expect(drawer.getByText('No learning outcomes published by SBE.').first()).toBeVisible();
-  await expect(drawer.getByText('weight not published').first()).toBeVisible();
-  await expect(drawer.getByText('None recorded yet.')).toBeVisible();
-  await expect(drawer.getByRole('link', { name: /Official course page/ })).toHaveAttribute('href', /code\.unimaas\.nl/);
+  // A course can be kept as a backup, which leaves it out of the ECTS total
+  await add(page, 'EBC2064');
+  await expect(page.getByTestId('host-ects')).toHaveText('26 of 30 ECTS');
+  await page.getByRole('button', { name: 'Make backup EBC2064' }).click();
+  await expect(page.getByTestId('host-ects')).toHaveText('19.5 of 30 ECTS');
+  await noHorizontalScroll(page);
+
+  // Details open in place
+  await available.locator('[data-code="EBC2030"]').getByRole('button').first().click();
+  const sheet = page.getByRole('dialog');
+  await expect(sheet.getByText('None recorded yet.')).toBeVisible();
+  await expect(sheet.getByText('None published.')).toBeVisible();
+  await expect(sheet.getByText(/weight not published/).first()).toBeVisible();
+  await expect(sheet.getByRole('link', { name: /Official page/ })).toHaveAttribute('href', /code\.unimaas\.nl/);
   await noHorizontalScroll(page);
   await page.keyboard.press('Escape');
-  await expect(drawer).toBeHidden();
+  await expect(sheet).toBeHidden();
+  await next(page).click();
 
-  await page.getByRole('button', { name: 'Next: Check' }).click();
-
-  // Check: reference dates, ECTS gap, no errors, Next enabled.
-  await expect(page.getByText(/2026-27 dates, shown for reference/)).toBeVisible();
-  await expect(page.getByText('Plan is 10.5 ECTS below your target (19.5 of 30).')).toBeVisible();
-  await expect(page.getByText(/Source: SBE Exchange Guide 2026–27/).first()).toBeVisible();
-  await noHorizontalScroll(page);
-  await page.getByRole('button', { name: 'Promote to Choice EBC2064' }).click();
-  await expect(page.getByText(/Period 1 has 3 courses/)).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Next: Draft' })).toBeDisabled();
-  await page.getByRole('button', { name: 'Make Backup EBC2064' }).click();
-  await expect(page.getByRole('button', { name: 'Next: Draft' })).toBeEnabled();
-  await page.getByRole('button', { name: 'Next: Draft' }).click();
-
-  // Draft
+  // Step 3: draft
+  await expect(page.getByRole('heading', { name: 'Your draft is ready' })).toBeVisible();
   await expect(page.getByTestId('draft-statement')).toHaveText('This is a draft. No course on this list has been approved by TCD.');
-  await expect(page.getByRole('cell', { name: 'EBC2063' }).first()).toBeVisible();
   await noHorizontalScroll(page);
   await page.getByRole('button', { name: 'Copy as text' }).click();
-  await expect(page.getByText('Copied to clipboard.')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Copied to clipboard' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Copy as text' })).toBeVisible({ timeout: 6000 });
+  await expect(page.locator('#draft-text')).toBeHidden();
+  await page.getByText('Show the text version').click();
+  await expect(page.locator('#draft-text')).toBeVisible();
+  await page.getByText('Show the text version').click();
+  await expect(page.locator('#draft-text')).toBeHidden();
   const clip = await page.evaluate(() => navigator.clipboard.readText());
   expect(clip).toContain('This is a draft. No course on this list has been approved by TCD.');
-  expect(clip).toContain('Course data captured: 11 September 2026');
+  expect(clip).toContain('BUU33700 | Contemporary Marketing Management | 5 ECTS');
   expect(clip).toContain('EBC2063 | Marketing Strategy and Practice | 6.5 ECTS | Period 1');
-  expect(clip).toContain('Backups');
+  expect(clip).toMatch(/Backups\r?\nEBC2064/);
 
   // Saved between visits
   await page.reload();
-  await expect(page.getByRole('cell', { name: 'EBC2063' }).first()).toBeVisible();
+  await expect(card(page, 'Your Maastricht courses').getByText('EBC2063').first()).toBeVisible();
 });
 
-test('2026–27 Semester 1: closed deadlines block the plan', async ({ page }) => {
-  await setup(page, '2026–27', /Semester 1/);
-  await addChoice(page, 'EBC2063');
-  await page.getByRole('button', { name: 'Next: Check' }).click();
-  await expect(page.getByText('Registration for Period 1 closed on 15 July 2026.')).toBeVisible();
-  await expect(page.getByTestId('deadline-1')).toContainText('Registration closed on 15 July 2026');
-  await expect(page.getByRole('button', { name: 'Next: Draft' })).toBeDisabled();
-  await expect(page.getByText('Resolve 1 error to continue.')).toBeVisible();
-  // Cannot skip ahead
-  await page.goto('/draft/');
-  await expect(page).toHaveURL(/\/check\/?$/);
-  // Removing the course clears the shortlist requirement and sends the student back
-  await page.getByRole('link', { name: 'Change the exchange year in Set up' }).click();
-  await expect(page).toHaveURL(/\/setup\/?$/);
+test('records from Contribute rank the courses', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'Contribute' }).click();
+  await expect(page.getByText('No records yet. The first one you add will appear here.')).toBeVisible();
+  await page.getByRole('button', { name: 'Add record' }).click();
+  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(0);
+
+  for (const outcome of ['Counted', 'Counted', 'Did not count']) await contribute(page, 'EBC2064', 'BUU33700', outcome);
+  await expect(page.getByText('EBC2064 added. In place of BUU33700, it now shows "Counted for 2 of 3".')).toBeVisible();
+  await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
+  await contribute(page, 'EBC2054', 'BUU33590', 'Counted'); // replaces a module this student does not pick
+  await contribute(page, 'EBC2063', 'BUU33700', 'Still waiting');
+  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(6);
+  await noHorizontalScroll(page);
+
+  await setup(page, 'Semester 1');
+  const backed = page.getByRole('list', { name: 'Counted for past students' });
+  await expect(backed.locator('[data-code]')).toHaveCount(2);
+  await expect(backed.locator('[data-code]').nth(0)).toContainText('Counted for 1 of 1');
+  await expect(backed.locator('[data-code]').nth(1)).toContainText('Counted for 2 of 3');
+  await expect(page.getByRole('list', { name: 'Other courses' }).locator('[data-code]').first()).not.toContainText('Counted for');
+  await backed.locator('[data-code="EBC2064"]').getByRole('button').first().click();
+  await expect(page.getByRole('dialog').getByText(/in place of Contemporary Marketing Management \(2025–26\)/)).toHaveCount(3);
+  await page.getByRole('button', { name: 'Close' }).click();
+  await noHorizontalScroll(page);
+
+  // Removing records takes the recommendation away again; the Start screen counts what is left
+  await page.getByRole('link', { name: 'Contribute' }).click();
+  for (let i = 0; i < 2; i++) await page.getByRole('button', { name: 'Remove the EBC2063 record' }).first().click();
+  await page.getByRole('link', { name: 'See the recommendations' }).click();
+  await expect(backed.locator('[data-code]')).toHaveCount(1);
+  await page.getByRole('link', { name: 'Module Record' }).click();
+  await expect(page.getByText('past TCD decisions').locator('..').locator('..')).toContainText('4');
 });
 
-test('2026–27 Semester 2 shows a live countdown', async ({ page }) => {
-  await setup(page, '2026–27', /Semester 2/);
-  await addChoice(page, 'EBC2088'); // period 5, deadline 21 February 2027
-  await page.getByRole('button', { name: 'Next: Check' }).click();
-  await expect(page.getByTestId('deadline-5')).toContainText('Register by 21 February 2027 · 63 days left');
-  await expect(page.getByText(/Registration for Period 5 closed/)).toHaveCount(0);
-  await expect(page.getByRole('button', { name: 'Next: Draft' })).toBeEnabled();
-  // Period 4 closed on 29 November 2026
-  await page.getByRole('link', { name: 'Shortlist' }).click();
-  await addChoice(page, 'EBC2023');
-  await page.getByRole('button', { name: 'Next: Check' }).click();
-  await expect(page.getByText('Registration for Period 4 closed on 29 November 2026.')).toBeVisible();
+test('filters narrow the list and can be reset', async ({ page }) => {
+  await setup(page, 'Semester 1');
+  const rows = card(page, 'Available modules').locator('[data-code]');
+  await page.getByRole('button', { name: 'Filters' }).click();
+  await page.getByRole('checkbox', { name: 'Period 1' }).check();
+  const n = semester1.filter((c) => c.periods.includes(1)).length;
+  await page.getByRole('button', { name: `View ${n} courses` }).click();
+  await expect(rows).toHaveCount(n);
+  await page.getByRole('button', { name: '1 Filter' }).click();
+  await page.getByRole('button', { name: 'Reset all filters' }).click();
+  await page.keyboard.press('Escape');
+  await expect(rows).toHaveCount(semester1.length);
 });
 
-test('changing semester asks first and keeps courses as Out of semester', async ({ page }) => {
-  await setup(page, '2027–28', /Semester 1/);
-  await addChoice(page, 'EBC2063');
-  await page.getByRole('link', { name: 'Set up' }).click();
-  await page.getByRole('radio', { name: /Semester 2/ }).click();
+test('changing semester asks first and keeps the courses', async ({ page }) => {
+  await setup(page, 'Semester 1');
+  await add(page, 'EBC2063');
+  await page.getByRole('link', { name: 'Go back' }).click();
+  const semester = page.getByLabel('Semester abroad');
+  await semester.selectOption({ label: 'Semester 2' });
   const dialog = page.getByRole('dialog', { name: 'Change your semester?' });
-  await expect(dialog).toBeVisible();
-  await expect(page.getByRole('radio', { name: /Semester 1/ })).toBeChecked();
   await dialog.getByRole('button', { name: 'Keep current semester' }).click();
-  await expect(page.getByRole('radio', { name: /Semester 1/ })).toBeChecked();
-  await page.getByRole('radio', { name: /Semester 2/ }).click();
+  await expect(semester).toHaveValue('semester1');
+  await semester.selectOption({ label: 'Semester 2' });
   await dialog.getByRole('button', { name: 'Change semester' }).click();
-  await expect(page.getByRole('radio', { name: /Semester 2/ })).toBeChecked();
-  await page.getByRole('button', { name: 'Next: Shortlist' }).click();
-  await expect(page.getByRole('heading', { name: 'Out of semester' })).toBeVisible();
-  await expect(page.getByText('EBC2063 Marketing Strategy and Practice')).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Next: Check' })).toBeDisabled();
+  await expect(semester).toHaveValue('semester2');
+  await add(page, 'BUU33710');
+  await next(page).click();
+  await expect(page.getByRole('list', { name: 'Outside your semester' }).locator('[data-code="EBC2063"]')).toBeVisible();
+  await expect(next(page)).toBeDisabled();
 });
 
-test('direct visits are guided back, and Start over clears everything', async ({ page }) => {
+test('keyboard: adding a module moves focus to the next row', async ({ page }) => {
+  await page.goto('/setup/');
+  await page.getByLabel('Semester abroad').selectOption({ label: 'Semester 1' });
+  const rows = card(page, 'Available modules').locator('[data-code]');
+  const second = await rows.nth(1).getAttribute('data-code');
+  await rows.nth(0).locator('[data-toggle]').focus();
+  await page.keyboard.press('Enter');
+  await expect(rows).toHaveCount(10);
+  await expect(page.locator(`[data-code="${second}"] [data-toggle]`)).toBeFocused();
+});
+
+test('direct visits are guided back, and Start over clears the plan but not the records', async ({ page }) => {
   await page.goto('/draft/');
   await expect(page).toHaveURL(/\/setup\/?$/);
-  await expect(page.getByRole('navigation', { name: 'Progress' }).getByText('Opens with the pilot')).toBeAttached();
-
-  await setup(page, '2027–28', /Full year/);
-  await addChoice(page, 'EBC2063');
+  await page.goto('/contribute/');
+  await contribute(page, 'EBC2063', 'BUU33700', 'Counted');
+  await setup(page, 'Full year');
   await page.getByRole('button', { name: 'Start over' }).click();
   await page.getByRole('dialog').getByRole('button', { name: 'Cancel' }).click();
   await expect(page).toHaveURL(/\/shortlist\/?$/);
@@ -165,12 +208,31 @@ test('direct visits are guided back, and Start over clears everything', async ({
   await expect(page).toHaveURL(/localhost:4173\/?$/);
   await page.goto('/shortlist/');
   await expect(page).toHaveURL(/\/setup\/?$/);
-  await expect(page.getByRole('radio', { name: /2027–28/ })).not.toBeChecked();
+  await expect(page.getByLabel('Semester abroad')).toHaveValue('');
+  await page.goto('/contribute/');
+  await expect(card(page, 'Records').getByRole('listitem')).toHaveCount(1);
 });
 
-test('a corrupt saved plan is ignored', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('moduleRecord.plan.v1', '{"version":1,"oops":'));
+test('corrupt saved data is ignored', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('moduleRecord.plan.v1', '{"version":1,"oops":');
+    localStorage.setItem('moduleRecord.records.v1', '{"version":1,"oops":');
+  });
   await page.goto('/setup/');
-  await expect(page.getByRole('heading', { name: 'Set up your exchange' })).toBeVisible();
-  await expect(page.getByRole('radio', { name: /Semester 1/ })).not.toBeChecked();
+  await expect(page.getByRole('heading', { name: 'Select your home modules' })).toBeVisible();
+  await page.goto('/contribute/');
+  await expect(page.getByText('No records yet. The first one you add will appear here.')).toBeVisible();
+});
+
+test('the trust accordion opens and closes', async ({ page }) => {
+  await page.goto('/');
+  const summary = page.getByText('What would make a plan trustworthy?');
+  const list = page.locator('ol').first();
+  await expect(list).toBeHidden();
+  await summary.click();
+  await expect(list).toBeVisible();
+  await page.waitForTimeout(400);
+  expect(await list.evaluate((el) => el.closest('details')?.open)).toBe(true);
+  await summary.click();
+  await expect(list).toBeHidden();
 });

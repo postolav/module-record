@@ -8,6 +8,7 @@ export const hostCourseSchema = z.object({
   name: z.string().min(1),
   ects: z.number().positive(),
   eqfLevel: z.number(),
+  description: z.string(),
   learningOutcomes: z.array(z.string()),
   language: z.array(z.string()),
   periods: z.array(z.number().int()).min(1),
@@ -26,6 +27,7 @@ export const homeModuleSchema = z.object({
   name: z.string().min(1),
   ects: z.number().positive(),
   eqfLevel: z.number(),
+  description: z.string(),
   learningOutcomes: z.array(z.string()),
   term: z.enum(['semester 1', 'semester 2', 'full year']),
   assessment: z.array(z.object({ label: z.string(), weight: z.number() })),
@@ -55,10 +57,6 @@ export const hostRulesSchema = z.object({
       }),
     )
     .min(1),
-  maxCoursesPerPeriod: z.number().int().positive(),
-  fullSemesterCourses: z.number().int().positive(),
-  fullSemesterNorm: z.string(),
-  levelExpectation: z.string(),
   deadlineWarningDays: z.number().int().positive(),
   source: z.string(),
   courseListSource: z.string(),
@@ -79,11 +77,10 @@ export interface ShortlistItem {
 
 export interface Plan {
   version: 1;
-  /** Academic year of the exchange, e.g. "2026-27"; null until chosen. */
-  year: string | null;
   semester: Semester | null;
   ectsTarget: number;
-  completedModules: string[];
+  /** Trinity modules the student would take at home this year, and is replacing abroad. */
+  homeModules: string[];
   shortlist: ShortlistItem[];
   notes: string;
   started: boolean;
@@ -107,10 +104,10 @@ export type Layers = z.infer<typeof layersSchema>;
 
 export const planSchema = z.object({
   version: z.literal(1),
-  year: z.string().regex(/^\d{4}-\d{2}$/).nullable(),
   semester: z.enum(['semester1', 'semester2', 'fullYear']).nullable(),
   ectsTarget: z.number().min(0).max(120),
-  completedModules: z.array(z.string()),
+  // Defaulted so plans saved before this field existed still load.
+  homeModules: z.array(z.string()).default([]),
   shortlist: z.array(
     z.object({
       code: z.string(),

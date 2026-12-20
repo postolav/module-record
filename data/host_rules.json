@@ -8,10 +8,6 @@
     { "n": 4, "semester": 2, "teachingStart": "2027-02-01", "teachingEnd": "2027-03-25", "registrationDeadline": "2026-11-29" },
     { "n": 5, "semester": 2, "teachingStart": "2027-04-12", "teachingEnd": "2027-06-04", "registrationDeadline": "2027-02-21" }
   ],
-  "maxCoursesPerPeriod": 2,
-  "fullSemesterCourses": 4,
-  "fullSemesterNorm": "4 courses + 1 skills training",
-  "levelExpectation": "2nd and 3rd-year courses",
   "deadlineWarningDays": 14,
   "source": "SBE Exchange Guide 2026–27",
   "courseListSource": "SBE Exchange Bachelor Courses list",

@@ -12,13 +12,6 @@ function parts(iso: string): [number, number, number] {
   return [Number(m[1]), Number(m[2]), Number(m[3])];
 }
 
-/** Whole calendar days from a to b (positive when b is later). Date-only, so no DST or timezone drift. */
-export function daysBetween(a: string, b: string): number {
-  const [ay, am, ad] = parts(a);
-  const [by, bm, bd] = parts(b);
-  return Math.round((Date.UTC(by, bm - 1, bd) - Date.UTC(ay, am - 1, ad)) / 86_400_000);
-}
-
 export function formatDate(iso: string): string {
   const [y, m, d] = parts(iso);
   return `${d} ${MONTHS[m - 1]} ${y}`;
@@ -32,10 +25,4 @@ export function startYear(academicYear: string): number {
 /** "2027-28" -> "2027–28" */
 export function displayYear(y: string): string {
   return y.replace('-', '–');
-}
-
-/** "2026-27" -> "2027-28" */
-export function nextYear(y: string): string {
-  const s = startYear(y) + 1;
-  return `${s}-${String((s + 1) % 100).padStart(2, '0')}`;
 }

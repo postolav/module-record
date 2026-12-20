@@ -1,5 +1,5 @@
-import type { HostCourse, HostRules, Plan } from './schemas';
-import { formatDate, displayYear } from './dates';
+import type { HomeModule, HostCourse, HostRules, Plan } from './schemas';
+import { formatDate } from './dates';
 import { SEMESTER_LABEL } from './labels';
 import { DRAFT_STATEMENT } from './copy';
 import { periodsForSemester, resolveShortlist, type ResolvedItem } from '../rules';
@@ -31,15 +31,18 @@ const line = (r: ResolvedItem) =>
   `${r.course.code} | ${r.course.name} | ${r.course.ects} ECTS | Period ${r.period} | ${r.course.url} | captured ${formatDate(r.course.capturedAt)}`;
 
 /** Plain text for "Copy as text". `courseDataCapturedAt` is the capture date of the course data (YYYY-MM-DD). */
-export function buildDraftText(plan: Plan, courses: HostCourse[], rules: HostRules, courseDataCapturedAt: string): string {
+export function buildDraftText(plan: Plan, courses: HostCourse[], rules: HostRules, courseDataCapturedAt: string, replacing: HomeModule[] = []): string {
   const model = draftModel(plan, courses, rules);
   const totals = ectsTotals(plan, model, rules);
   const out: string[] = [
     'Module Record: draft Learning Agreement',
-    `Exchange: ${rules.host}, ${displayYear(plan.year ?? '')}, ${plan.semester ? SEMESTER_LABEL[plan.semester] : ''}`,
+    `Exchange: ${rules.host}, ${plan.semester ? SEMESTER_LABEL[plan.semester] : ''}`,
     `Course data captured: ${formatDate(courseDataCapturedAt)} (${rules.courseListSource})`,
     `Registration rules captured: ${formatDate(rules.capturedAt)} (${rules.source})`,
     '',
+    ...(replacing.length > 0
+      ? ['Trinity modules I would take at home', ...replacing.map((m) => `${m.code} | ${m.name} | ${m.ects} ECTS`), '']
+      : []),
     'Choices',
     ...model.choices.map(line),
     ...totals.map((t) =>

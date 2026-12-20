@@ -2,28 +2,12 @@ import type { HostCourse, HostRules } from '../lib/schemas';
 import { normaliseTitle } from './helpers';
 import type { RuleMessage } from './types';
 
-/** R1–R5. Never returns an approval or a match state. */
+/** R3–R5. Never returns an approval or a match state. */
 export function courseWarnings(course: HostCourse, allCourses: HostCourse[], rules: HostRules): RuleMessage[] {
   const out: RuleMessage[] = [];
   const guide = rules.source;
   const list = rules.courseListSource;
 
-  if (course.code.startsWith('EBC1')) {
-    out.push({
-      id: 'R1',
-      level: 'warning',
-      text: `First-year course. SBE expects exchange students to take ${rules.levelExpectation}.`,
-      source: guide,
-    });
-  }
-  if (course.code.startsWith('BENC')) {
-    out.push({
-      id: 'R2',
-      level: 'info',
-      text: `Business Engineering course (${course.ects} ECTS).`,
-      source: guide,
-    });
-  }
   const title = normaliseTitle(course.name);
   const same = allCourses.filter((c) => c.code !== course.code && normaliseTitle(c.name) === title).map((c) => c.code);
   if (same.length > 0) {

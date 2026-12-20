@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { daysBetween, formatDate, localToday, startYear } from '../../src/lib/dates';
+import { formatDate, localToday, startYear } from '../../src/lib/dates';
 import { courseInSemester, normaliseTitle, periodsForSemester } from '../../src/rules';
 import { course, rules } from './fixtures';
 
@@ -7,10 +7,6 @@ describe('dates', () => {
   it('localToday uses local calendar parts, not UTC', () => {
     expect(localToday(new Date(2026, 11, 5, 23, 59))).toBe('2026-12-05');
     expect(localToday(new Date(2027, 0, 1, 0, 1))).toBe('2027-01-01');
-  });
-  it('daysBetween counts calendar days across a DST change', () => {
-    expect(daysBetween('2027-03-27', '2027-03-29')).toBe(2);
-    expect(daysBetween('2026-12-20', '2026-07-15')).toBe(-158);
   });
   it('formats and parses', () => {
     expect(formatDate('2026-07-15')).toBe('15 July 2026');

@@ -1,28 +1,32 @@
-import type { HostCourse, HostRules, Plan } from './schemas';
-import { checkPlan, resolveShortlist } from '../rules';
+import type { HomeModule, HostCourse, HostRules, Plan } from './schemas';
+import { resolveShortlist } from '../rules';
 
 export const STEPS = [
-  { n: 0, label: 'Start', path: '/' },
-  { n: 1, label: 'Set up', path: '/setup/' },
-  { n: 2, label: 'Shortlist', path: '/shortlist/' },
-  { n: 3, label: 'Check', path: '/check/' },
-  { n: 4, label: 'Draft', path: '/draft/' },
+  { n: 0, path: '/' },
+  { n: 1, path: '/setup/' },
+  { n: 2, path: '/shortlist/' },
+  { n: 3, path: '/draft/' },
 ] as const;
 
-export interface Progress {
-  /** complete[n] says whether step n's exit condition is met (1–3 matter). */
-  complete: Record<1 | 2 | 3, boolean>;
-  /** Furthest step the student may open. */
-  maxReachable: 1 | 2 | 3 | 4;
-  errorCount: number;
+/** Whether a Trinity module runs in the semester(s) the student is away. */
+export function homeInSemester(m: HomeModule, semester: Plan['semester']): boolean {
+  if (semester === null) return false;
+  return semester === 'fullYear' || m.term === 'full year' || m.term.replace(' ', '') === semester;
 }
 
-export function progress(plan: Plan, courses: HostCourse[], rules: HostRules, today: string): Progress {
-  const c1 = plan.year !== null && plan.semester !== null;
-  const choices = c1 ? resolveShortlist(plan, courses, rules).inPlan.filter((r) => r.item.role === 'choice') : [];
-  const c2 = c1 && choices.length > 0;
-  const errorCount = c2 ? checkPlan(plan, courses, rules, today).filter((m) => m.level === 'error').length : 0;
-  const c3 = c2 && errorCount === 0;
-  const maxReachable = !c1 ? 1 : !c2 ? 2 : !c3 ? 3 : 4;
-  return { complete: { 1: c1, 2: c2, 3: c3 }, maxReachable, errorCount };
+/** The student's Trinity picks, in the order they were added. Picks from another semester are kept in the plan but left out here. */
+export function homePicks(plan: Plan, modules: HomeModule[]): HomeModule[] {
+  const byCode = new Map(modules.map((m) => [m.code, m]));
+  return plan.homeModules.flatMap((c) => byCode.get(c) ?? []).filter((m) => homeInSemester(m, plan.semester));
+}
+
+export interface Progress {
+  /** Furthest step the student may open. */
+  maxReachable: 1 | 2 | 3;
+}
+
+export function progress(plan: Plan, modules: HomeModule[], courses: HostCourse[], rules: HostRules): Progress {
+  if (plan.semester === null || homePicks(plan, modules).length === 0) return { maxReachable: 1 };
+  const hasChoice = resolveShortlist(plan, courses, rules).inPlan.some((r) => r.item.role === 'choice');
+  return { maxReachable: hasChoice ? 3 : 2 };
 }

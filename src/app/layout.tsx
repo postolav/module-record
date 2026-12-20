@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import '@fontsource-variable/inter';
-import '@fontsource/libre-caslon-text/400.css';
 import './globals.css';
 import { PlanProvider } from '../state/PlanProvider';
+import { RecordsProvider } from '../state/RecordsProvider';
 import { Shell } from '../components/Shell';
 
 export const metadata: Metadata = {
@@ -16,7 +16,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <PlanProvider>
-          <Shell>{children}</Shell>
+          <RecordsProvider>
+            <Shell>{children}</Shell>
+          </RecordsProvider>
         </PlanProvider>
       </body>
     </html>

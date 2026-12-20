@@ -13,14 +13,14 @@
    "title": "Whether you may take it",
    "status": "publicDated",
    "dataset": "host",
-   "body": "SBE's Exchange Bachelor Courses list. It can change, and each period has its own registration deadline."
+   "body": "SBE's Exchange Bachelor Courses list. It can change from one year to the next."
   },
   {
    "n": 3,
    "title": "What TCD has accepted before",
    "status": "missing",
    "dataset": null,
-   "body": "Draft and final Learning Agreements, and what counted, from returned students. Empty until a pilot runs."
+   "body": "Draft and final Learning Agreements, and what counted, from returned students. Empty until past students add what counted for them."
   },
   {
    "n": 4,

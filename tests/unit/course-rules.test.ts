@@ -8,16 +8,6 @@ describe('courseWarnings', () => {
   it('returns nothing for an ordinary course', () => {
     expect(ids(course('EBC2063'))).toEqual([]);
   });
-  it('R1 warns on first-year EBC1 courses and cites the guide', () => {
-    const [m] = courseWarnings(course('EBC1017'), [], rules);
-    expect(m).toMatchObject({ id: 'R1', level: 'warning', source: rules.source });
-    expect(m?.text).toContain(rules.levelExpectation);
-  });
-  it('R2 flags BENC courses as info with their ECTS', () => {
-    const [m] = courseWarnings(course('BENC2009'), [], rules);
-    expect(m).toMatchObject({ id: 'R2', level: 'info' });
-    expect(m?.text).toContain('5 ECTS');
-  });
   it('R3 lists other courses with the same title, ignoring case and bracketed suffixes', () => {
     const a = course('EBC2080', { name: 'Behavioural Economics (IB/IBE)' });
     const b = course('EBC2094', { name: 'Behavioural  economics' });
@@ -38,7 +28,7 @@ describe('courseWarnings', () => {
     expect(m?.text).toContain('1, 4');
   });
   it('never produces approval or match wording', () => {
-    const c = course('EBC1017', { periods: [1, 4], learningOutcomes: [] });
+    const c = course('EBC2017', { periods: [1, 4], learningOutcomes: [] });
     const all = courseWarnings(c, [c, course('X', { name: c.name })], rules).map((m) => m.text).join(' ');
     expect(all).not.toMatch(/approved|match|equivalent/i);
   });
